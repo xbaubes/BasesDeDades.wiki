@@ -12,6 +12,6 @@
 
   - [Subpage3](subpagina3)
 
-  - [1](1/subpagina3.md)
+  - [md](1/subpagina3.md)
 
-  - [1](1/DB.pdf)
+  - [pdf](1/DB.pdf)
