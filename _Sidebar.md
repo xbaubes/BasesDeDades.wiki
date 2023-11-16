@@ -1,5 +1,6 @@
 **Wiki**
 
+[Home](home)
 [Subpage](subpagina)
 
 **Inici**
