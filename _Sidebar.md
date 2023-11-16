@@ -1,15 +1,13 @@
-**Wiki**
+- **Wiki**
 
-[Home](home)
+  - [Home](home)
 
-**Inici**
+- **Inici**
 
-[Subpage1](subpagina1)
+  - [Subpage1](subpagina1)
 
-**Altres**
+- **Altres**
 
-[Subpage2](subpagina2)
+  - [Subpage2](subpagina2)
 
-[Subpage3](subpagina3)
-
-[Subpage4](./1)
+  - [Subpage3](subpagina3)
