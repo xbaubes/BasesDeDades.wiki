@@ -4,10 +4,10 @@
 
 **Inici**
 
-[Subpage](subpagina)
+[Subpage1](subpagina1)
 
 **Altres**
 
-[page2](pagina2)
+[Subpage2](subpagina2)
 
-[rrrrr](paginarrr)
+[Subpage3](subpagina3)
