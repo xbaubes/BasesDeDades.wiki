@@ -8,6 +8,6 @@
 
 **Altres**
 
-[page 2](pagina 2)
+[page2](pagina 2)
 
 [rrrrr](pagina rrr)
