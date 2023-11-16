@@ -1,0 +1,5 @@
+test mw
+
+[[MiPagina/SubPagina]]
+
+[[mediawiki/SubPagina]]
