@@ -2,9 +2,11 @@
 
 [Home](home)
 
+**Inici**
+
 [Subpage](subpagina)
 
-**Inici**
+**Altres**
 
 [page 2](pagina 2)
 [rrr](pagina rrr)
