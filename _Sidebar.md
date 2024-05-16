@@ -8,6 +8,8 @@
 
   - [mediawiki](mediawiki)
 
+    - [mediawiki2](mediawiki)
+
 - **Altres**
 
   - [Subpage2](subpagina2)
