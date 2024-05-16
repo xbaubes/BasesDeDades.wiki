@@ -3,5 +3,3 @@ test mw
 [[MiPagina/SubPagina]]
 
 [[mediawiki/SubPagina]]
-
-[Subpage2](subpagina2)
