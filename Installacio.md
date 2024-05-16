@@ -1,3 +1,3 @@
 Instal·lació
 
-[Installacio](Installacio/InstallacioWindows)
+[Installacio](Installacio/Windows)
