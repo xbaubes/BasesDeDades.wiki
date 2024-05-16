@@ -15,7 +15,7 @@ Welcome to the BasesDeDades wiki!
 
 ---
 
-[hola](google.cat)
+[hola](miau)
 
 ![text](https://upload.wikimedia.org/wikipedia/commons/4/4e/Wiki-black.png)
 
