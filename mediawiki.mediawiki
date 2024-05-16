@@ -4,4 +4,4 @@ test mw
 
 [[mediawiki/SubPagina]]
 
-[MiPagina/SubPagina](subpagina2)
+[Subpage2](subpagina2)
