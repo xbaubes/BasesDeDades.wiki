@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/xbaubes/xbaubes/main/CC.png" alt="CC(BY)" width="200">
+<img src="https://raw.githubusercontent.com/xbaubes/xbaubes/main/CC.png" alt="CC(BY)" width="160">
 
 Autor: Xavier Baubés Parramon
 <br>
