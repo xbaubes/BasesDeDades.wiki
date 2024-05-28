@@ -1,4 +1,4 @@
-<a href="http://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer"><img src="https://raw.githubusercontent.com/xbaubes/xbaubes/main/CC.png" alt="CC(BY)" width="170"></a>
+<img src="https://raw.githubusercontent.com/xbaubes/xbaubes/main/CC.png" alt="CC(BY)" width="170">
 
 Autor: Xavier Baubés Parramon
 <br>
