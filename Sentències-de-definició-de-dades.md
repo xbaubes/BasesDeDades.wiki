@@ -1,3 +1,5 @@
+DDL (Data Definition Language)
+
 ## CREATE
 Per crear noves taules, esquemes, índexs, etc.
 
