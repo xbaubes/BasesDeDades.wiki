@@ -1,0 +1,1 @@
+# Sentències de control de transaccions (TCL)
