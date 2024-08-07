@@ -1,3 +1,5 @@
+DML (Data Manipulation Language)
+
 ## SELECT
 Per recuperar dades de la base de dades.
 
