@@ -10,7 +10,7 @@
 
     - [mediawiki2](mediawiki)
 
-- **Sentències SQL**
+- **[Sentències SQL](Sentències-SQL)**
 
   - [Definició de dades](Sentències-de-definició-de-dades-(DDL))
 
