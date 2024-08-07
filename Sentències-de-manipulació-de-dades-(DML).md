@@ -1,7 +1,7 @@
-## SELECT
+### SELECT
 Per recuperar dades de la base de dades.
 
-## INSERT
+### INSERT
 Per inserir noves files a una taula.
 
 ## UPDATE
