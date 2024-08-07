@@ -1,12 +1,12 @@
 Una sentència SQL (Structured Query Language) és una instrucció que s'utilitza per interactuar amb una base de dades relacional. Les sentències SQL permeten realitzar una àmplia varietat d'operacions, com ara la creació i modificació de l'estructura de la base de dades, la inserció, actualització i eliminació de dades, així com la recuperació i manipulació d'aquestes dades. A continuació es detallen les categories principals de sentències SQL i les seves funcions:
 
-  - [Definició de dades](Sentències-de-definició-de-dades-(DDL))
+  - [Definició de dades](Sentències-de-definició-de-dades)
 
-  - [Manipulació de dades](Sentències-de-manipulació-de-dades-(DML))
+  - [Manipulació de dades](Sentències-de-manipulació-de-dades)
 
-  - [Control de dades](Sentències-de-control-de-dades-(DCL))
+  - [Control de dades](Sentències-de-control-de-dades)
 
-  - [Control de transaccions](Sentències-de-control-de-transaccions-(TCL))
+  - [Control de transaccions](Sentències-de-control-de-transaccions)
 
 
 ## Base de dades per practicar les sentències SQL
