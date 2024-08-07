@@ -10,4 +10,9 @@ Per eliminar taules, esquemes, índexs, etc.
 ## TRUNCATE
 Per eliminar totes les files d'una taula, deixant l'estructura de la taula intacta.
 
-### BIBLIOGRAFIA I WEBGRAFIA
+---
+
+**BIBLIOGRAFIA I WEBGRAFIA**
+
+asdfgtyhu
+asdfgh
