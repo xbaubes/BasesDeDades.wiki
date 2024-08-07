@@ -11,7 +11,7 @@ Una sentència SQL (Structured Query Language) és una instrucció que s'utilitz
 
 ## Base de dades per practicar les sentències SQL
 
-La taula `Pizza` conté les pizzes que ofereix la pizzeria, la taula `Ingredient` conté ingredients i la taula `Composicio` conté, per cada pizza, els ingredients necessaris per prepara-la i la seva quantitat.
+La taula `Pizza` conté les pizzes que ofereix la `Pizzeria`, la taula `Ingredient` conté ingredients i la taula `Composicio` conté, per cada pizza, els ingredients necessaris per prepara-la i la seva quantitat.
 
 ![Pizzeria](https://github.com/xbaubes/BasesDeDades/wiki/SentenciesSQL/pizzeria.png)
 
