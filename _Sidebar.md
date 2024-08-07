@@ -12,7 +12,7 @@
 
 - **Sentències SQL**
 
-  - [Manipulació de dades](Sentències de)
+  - [Manipulació de dades](Sentències_de)
 
   - [Definició de dades](Sentències de definició de dades (DDL))
 
