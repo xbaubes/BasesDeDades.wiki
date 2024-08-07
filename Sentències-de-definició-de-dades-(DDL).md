@@ -7,5 +7,5 @@ Per modificar l'estructura d'una taula existent.
 ## DROP
 Per eliminar taules, esquemes, índexs, etc.
 
-##TRUNCATE
+## TRUNCATE
 Per eliminar totes les files d'una taula, deixant l'estructura de la taula intacta.
