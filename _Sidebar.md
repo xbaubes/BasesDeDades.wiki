@@ -10,6 +10,16 @@
 
     - [mediawiki2](mediawiki)
 
+- **Sentències SQL**
+
+  - [Sentències de manipulació de dades (DML)](dml)
+
+  - [Sentències de definició de dades (DDL)](ddl)
+
+  - [Sentències de control de dades (DCL)](dcl)
+
+  - [Sentències de control de transaccions (TCL)](tcl)
+
 - **Altres**
 
   - [Subpage2](subpagina2)
