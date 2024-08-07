@@ -12,7 +12,7 @@
 
 - **Sentències SQL**
 
-  - [Manipulació de dades](Sentències de manipulació de dades (DML))
+  - [Manipulació de dades](Sentències de manipulació de dades)
 
   - [Definició de dades](Sentències de definició de dades (DDL))
 
