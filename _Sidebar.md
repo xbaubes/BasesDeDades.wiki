@@ -12,13 +12,13 @@
 
 - **Sentències SQL**
 
-  - [Sentències de manipulació de dades (DML)](dml)
+  - [Manipulació de dades](dml)
 
-  - [Sentències de definició de dades (DDL)](ddl)
+  - [Definició de dades](ddl)
 
-  - [Sentències de control de dades (DCL)](dcl)
+  - [Control de dades](dcl)
 
-  - [Sentències de control de transaccions (TCL)](tcl)
+  - [Control de transaccions](tcl)
 
 - **Altres**
 
