@@ -7,7 +7,7 @@ Per inserir noves files a una taula.
 INSERT INTO Pizza (Nom) 
 VALUES ('Margarita');
 
--- Inserir ingredients
+-- Inserir 2 ingredients
 INSERT INTO Ingredient (Nom) 
 VALUES ('Tomàquet'), ('Mozzarella');
 
