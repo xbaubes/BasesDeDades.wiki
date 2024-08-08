@@ -37,6 +37,7 @@ CREATE TABLE ComandaPizza (
 );
 
 ```
+![Pizzeria](https://github.com/xbaubes/BasesDeDades/wiki/SentenciesSQL/pizzeriaV2.png)
 
 ## ALTER
 Per modificar l'estructura d'una taula existent.
