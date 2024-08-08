@@ -26,9 +26,11 @@ CREATE TABLE Comanda (
 CREATE TABLE ComandaPizza (
     ID_comanda INT,
     ID_pizza INT,
-    Quantitat INT NOT NULL, -- Quantitat de pizza amb la ID_pizza indicada que inlou la comanda
-    -- Clau primària composta garanteix que la combinació de ID_comanda i ID_pizza sigui única en la taula.
-    -- Això significa que no pots tenir dues entrades amb el mateix ID_comanda i ID_pizza.
+    Quantitat INT NOT NULL, -- Quantitat de pizzes amb la ID_pizza indicada que inlou la 'Comanda'
+    -- Clau primària composta garanteix que la combinació de ID_comanda i ID_pizza sigui única en la taula
+    -- Això significa que no pots tenir dues entrades amb el mateix ID_comanda i ID_pizza
+    -- Per una mateixa 'Comanda' es generen registres a 'ComandaPizza' per cada tipus de 'Pizza' sol·licitada pel client ...
+    -- no es generen pel mateix tipus, tenim el camp Quantitat per si en vol vàries del mateix tipus
     PRIMARY KEY (ID_comanda, ID_pizza),
     FOREIGN KEY (ID_comanda) REFERENCES Comanda(ID_comanda),
     FOREIGN KEY (ID_pizza) REFERENCES Pizza(ID_pizza)
