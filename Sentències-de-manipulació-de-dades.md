@@ -6,6 +6,14 @@ Per recuperar dades de la base de dades.
 -- Seleccionar les pizzes amb nom 'Margarita'
 SELECT * FROM Pizza
 WHERE Nom = 'Margarita';
+
+-- Mostrar la composició de la pizza amb ID 1, incloent noms d'ingredients i quantitats
+SELECT p.Nom AS Pizza, i.Nom AS Ingredient, c.Quantitat
+FROM Composicio c
+JOIN Pizza p ON c.ID_pizza = p.ID_pizza
+JOIN Ingredient i ON c.ID_ingredient = i.ID_ingredient
+WHERE p.ID_pizza = 1;
+
 ```
 
 ## INSERT
