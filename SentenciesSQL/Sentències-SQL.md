@@ -51,15 +51,14 @@ CREATE TABLE Composicio (
     FOREIGN KEY (ID_pizza) REFERENCES Pizza(ID_pizza),
     FOREIGN KEY (ID_ingredient) REFERENCES Ingredient(ID_ingredient)
 );
-
 ```
 
 ---
 
 **BIBLIOGRAFIA I WEBGRAFIA**
 
+"ChatGPT", [chatgpt.com](https://chatgpt.com/)
+
 "QuickDBD", [quickdatabasediagrams.com](https://www.quickdatabasediagrams.com/)
 
 "w3 Schools", [w3schools.com](https://www.w3schools.com/sql/sql_examples.asp)
-
-
