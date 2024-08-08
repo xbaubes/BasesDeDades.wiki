@@ -21,7 +21,7 @@ Per inserir noves files a una taula.
 ```sql
 -- Insertar una nova composició a la taula 'Composicio'
 INSERT INTO Composicio (ID_pizza, ID_ingredient, Quantitat)
-VALUES (1, 1, 200);  -- Cal que ID_pizza = 1 i ID_ingredient = 1 existeixin
+VALUES (1, 2, 200);  -- Cal que ID_pizza = 1 i ID_ingredient = 2 existeixin
 ```
 
 ## UPDATE
