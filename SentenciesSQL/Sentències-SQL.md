@@ -17,7 +17,7 @@ Cada pizza pot tenir múltiples registres a `Composicio`, cadascun d'ells indica
 
 Cada ingredient pot aparèixer en múltiples registres a `Composicio`, cadascun d'ells associat amb una pizza específica.
 
-Cada registre de `Composicio` representa una combinació única de pizza i ingredient, és a dir, la mateixa combinació d'una pizza amb un ingredient específic no pot aparèixer més d'una vegada en aquesta taula.
+Cada registre de `Composicio` representa una combinació única de pizza i ingredient, és a dir, la mateixa combinació d'una pizza amb un ingredient específic no pot aparèixer més d'una vegada en aquesta taula. La combinació de les dos claus foranes es podria haver usat com a clau primària.
 
 ![Pizzeria](https://github.com/xbaubes/BasesDeDades/wiki/SentenciesSQL/pizzeria.png)
 
