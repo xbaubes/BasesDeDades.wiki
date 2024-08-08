@@ -21,7 +21,7 @@ CREATE TABLE Comanda (
     FOREIGN KEY (ID_client) REFERENCES Client(ID_client)
 );
 -- Creació de la taula 'ComandaPizza' que gestiona les relacions entre les comandes i les pizzes
--- Aquesta taula intermediària permet que una comanda inclogui vàries pizzes
+-- Aquesta taula intermediària permet que una comanda inclogui vàries pizzes, cada 'Comanda' pot tenir associada vàries 'ComandaPizza'
 CREATE TABLE ComandaPizza (
     ID_comanda INT,
     ID_pizza INT,
