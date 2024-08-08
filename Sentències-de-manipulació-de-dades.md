@@ -5,7 +5,7 @@ Per inserir noves files a una taula.
 ```sql
 -- Inserir una nova pizza
 INSERT INTO Pizza (Nom) 
-VALUES ('Margherita');
+VALUES ('Margarita');
 
 -- Inserir ingredients
 INSERT INTO Ingredient (Nom) 
