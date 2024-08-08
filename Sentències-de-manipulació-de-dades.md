@@ -1,5 +1,21 @@
 DML (Data Manipulation Language)
 
+## INSERT
+Per inserir noves files a una taula.
+```sql
+-- Inserir una nova pizza
+INSERT INTO Pizza (Nom) 
+VALUES ('Margherita');
+
+-- Inserir ingredients
+INSERT INTO Ingredient (Nom) 
+VALUES ('Tomàquet'), ('Mozzarella');
+
+-- Insertar una nova composició a la taula 'Composicio'
+INSERT INTO Composicio (ID_pizza, ID_ingredient, Quantitat)
+VALUES (1, 2, 200);  -- Cal que ID_pizza = 1 i ID_ingredient = 2 existeixin
+```
+
 ## SELECT
 Per recuperar dades de la base de dades.
 ```sql
@@ -14,14 +30,11 @@ JOIN Pizza p ON c.ID_pizza = p.ID_pizza
 JOIN Ingredient i ON c.ID_ingredient = i.ID_ingredient
 WHERE p.ID_pizza = 1;
 
-```
-
-## INSERT
-Per inserir noves files a una taula.
-```sql
--- Insertar una nova composició a la taula 'Composicio'
-INSERT INTO Composicio (ID_pizza, ID_ingredient, Quantitat)
-VALUES (1, 2, 200);  -- Cal que ID_pizza = 1 i ID_ingredient = 2 existeixin
+-- Comptar el nombre d'ingredients per cada pizza
+SELECT p.ID_pizza, p.Nom AS Pizza, COUNT(c.ID_ingredient) AS Nombre_ingredients
+FROM Composicio c
+JOIN Pizza p ON c.ID_pizza = p.ID_pizza
+GROUP BY p.ID_pizza;
 ```
 
 ## UPDATE
