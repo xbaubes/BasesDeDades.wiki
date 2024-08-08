@@ -20,6 +20,16 @@ CREATE TABLE Comanda (
     Total DECIMAL(10, 2) NOT NULL,
     FOREIGN KEY (ID_client) REFERENCES Client(ID_client)
 );
+-- Creació de la taula intermediària 'ComandaPizza' que gestiona les relacions entre les comandes i les pizzes
+CREATE TABLE ComandaPizza (
+    ID_comanda INT,
+    ID_pizza INT,
+    Quantitat INT NOT NULL,
+    PRIMARY KEY (ID_comanda, ID_pizza),
+    FOREIGN KEY (ID_comanda) REFERENCES Comanda(ID_comanda),
+    FOREIGN KEY (ID_pizza) REFERENCES Pizza(ID_pizza)
+);
+
 ```
 
 ## ALTER
