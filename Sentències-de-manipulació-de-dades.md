@@ -26,7 +26,7 @@ WHERE ID_ingredient = 2;
 ```
 
 ## DELETE
-Per eliminar files d'una taula.
+Per eliminar files existents d'una taula.
 ```sql
 -- Eliminar la pizza amb ID 1
 DELETE FROM Pizza
