@@ -17,7 +17,7 @@ Cada pizza pot tenir múltiples registres a `Composicio`, cadascun d'ells indica
 
 Cada ingredient pot aparèixer en múltiples registres a `Composicio`, cadascun d'ells associat amb una pizza específica.
 
-Cada registre de `Composicio` representa una combinació única de pizza i ingredient, és a dir, la mateixa combinació d'una pizza amb un ingredient específic no pot aparèixer més d'una vegada en aquesta taula. La combinació de les dos claus foranes es podria haver usat com a clau primària.
+Cada registre de `Composicio` representa una combinació única de pizza i ingredient, és a dir, la mateixa combinació d'una pizza amb un ingredient específic no pot aparèixer més d'una vegada en aquesta taula. Això s'aconsegueix fent que la clau primària sigui composta de les dos claus foranes.
 
 ![Pizzeria](https://github.com/xbaubes/BasesDeDades/wiki/SentenciesSQL/pizzeria.png)
 
@@ -42,12 +42,12 @@ CREATE TABLE Ingredient (
     Nom VARCHAR(100) NOT NULL
 );
 
--- Creació de la taula Composicio
+-- Creació de la taula Composicio amb clau primària composta
 CREATE TABLE Composicio (
-    ID_composicio INT AUTO_INCREMENT PRIMARY KEY,
     ID_pizza INT,
     ID_ingredient INT,
     Quantitat INT NOT NULL,
+    PRIMARY KEY (ID_pizza, ID_ingredient),
     FOREIGN KEY (ID_pizza) REFERENCES Pizza(ID_pizza),
     FOREIGN KEY (ID_ingredient) REFERENCES Ingredient(ID_ingredient)
 );
