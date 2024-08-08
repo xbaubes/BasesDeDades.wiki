@@ -51,5 +51,5 @@ Per eliminar files existents d'una taula.
 ```sql
 -- Eliminar la pizza amb ID 1
 DELETE FROM Pizza
-WHERE ID_pizza = 1;
+WHERE ID_pizza = 1; -- No el podràs esborrar si té un registre a la taula 'Composicio'
 ```
