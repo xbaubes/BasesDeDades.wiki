@@ -37,6 +37,8 @@ CREATE TABLE ComandaPizza (
 );
 
 ```
+Diagrama complet amb les 3 noves taules afegides i les seves relacions:
+
 ![Pizzeria](https://github.com/xbaubes/BasesDeDades/wiki/SentenciesSQL/pizzeriaV2.png)
 
 ## ALTER
