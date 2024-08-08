@@ -25,7 +25,7 @@ CREATE TABLE Comanda (
 CREATE TABLE ComandaPizza (
     ID_comanda INT,
     ID_pizza INT,
-    Quantitat INT NOT NULL, -- Quantitat d'aquest tipus de pizza que inlou la comanda
+    Quantitat INT NOT NULL, -- Quantitat de pizza amb ID_pizza indicada que inlou la comanda
     PRIMARY KEY (ID_comanda, ID_pizza),
     FOREIGN KEY (ID_comanda) REFERENCES Comanda(ID_comanda),
     FOREIGN KEY (ID_pizza) REFERENCES Pizza(ID_pizza)
