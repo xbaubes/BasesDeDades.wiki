@@ -41,7 +41,7 @@ DROP TABLE Composicio;
 ```
 
 ## TRUNCATE
-Per eliminar totes les files d'una taula, deixant l'estructura de la taula intacta.
+Per eliminar totes les files d'una taula, deixant l'estructura de la taula intacta. No és selectiva.
 ```sql
 -- Eliminar totes les files de la taula 'Composicio'
 TRUNCATE TABLE Composicio;
