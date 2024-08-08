@@ -2,12 +2,33 @@ DML (Data Manipulation Language)
 
 ## SELECT
 Per recuperar dades de la base de dades.
+```sql
+-- Seleccionar les pizzes amb nom 'Margarita'
+SELECT * FROM Pizza
+WHERE Nom = 'Margarita';
+```
 
 ## INSERT
 Per inserir noves files a una taula.
+```sql
+-- Insertar una nova composició a la taula 'Composicio'
+INSERT INTO Composicio (ID_pizza, ID_ingredient, Quantitat)
+VALUES (1, 1, 200);  -- Suposant que ID_pizza = 1 i ID_ingredient = 1 existeixen
+```
 
 ## UPDATE
 Per actualitzar dades existents en una taula.
+```sql
+-- Actualitzar el nom de l'ingredient amb ID 2
+UPDATE Ingredient
+SET Nom = 'Oli d\'oliva'
+WHERE ID_ingredient = 2;
+```
 
 ## DELETE
 Per eliminar files d'una taula.
+```sql
+-- Eliminar la pizza amb ID 1
+DELETE FROM Pizza
+WHERE ID_pizza = 1;
+```
