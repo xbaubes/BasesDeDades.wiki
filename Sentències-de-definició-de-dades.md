@@ -1,20 +1,48 @@
-DDL (Data Definition Language)
+Les sentències de definició de dades (Data Definition Language -DDL-) són instruccions SQL utilitzades per crear, modificar i eliminar estructures de bases de dades com taules, índexs i esquemes.
+Aquestes sentències defineixen l'estructura de la base de dades però no afecten les dades contingudes.
 
 ## CREATE
 Per crear noves taules, esquemes, índexs, etc.
+```sql
+-- Creació de la taula 'Client'
+CREATE TABLE Client (
+    ID_client INT AUTO_INCREMENT PRIMARY KEY,
+    Nom VARCHAR(100) NOT NULL,
+    Cognom VARCHAR(100) NOT NULL,
+    Email VARCHAR(100),
+    Telefon VARCHAR(15)
+);
+-- Creació de la taula 'Comanda'
+CREATE TABLE Comanda (
+    ID_comanda INT AUTO_INCREMENT PRIMARY KEY,
+    ID_client INT,
+    Data_comanda DATETIME NOT NULL,
+    Total DECIMAL(10, 2) NOT NULL,
+    FOREIGN KEY (ID_client) REFERENCES Client(ID_client)
+);
+```
 
 ## ALTER
 Per modificar l'estructura d'una taula existent.
+```sql
+-- Afegir la columna 'Preu' a la taula 'Pizza'
+ALTER TABLE Pizza
+ADD Preu DECIMAL(5, 2) NOT NULL;
+```
 
 ## DROP
 Per eliminar taules, esquemes, índexs, etc.
+```sql
+-- Eliminar la columna 'Preu' de la taula 'Pizza'
+ALTER TABLE Pizza
+DROP COLUMN Preu;
+-- Eliminar la taula 'Composicio' de la base de dades
+DROP TABLE Composicio;
+```
 
 ## TRUNCATE
 Per eliminar totes les files d'una taula, deixant l'estructura de la taula intacta.
-
----
-
-**BIBLIOGRAFIA I WEBGRAFIA**
-
-asdfgtyhu
-asdfgh
+```sql
+-- Eliminar totes les files de la taula 'Composicio'
+TRUNCATE TABLE Composicio;
+```
