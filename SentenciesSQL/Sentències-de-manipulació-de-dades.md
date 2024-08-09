@@ -1,4 +1,4 @@
-DML (Data Manipulation Language)
+Les sentències de manipulació de dades (Data Manipulation Language -DML-) són instruccions SQL utilitzades per manipular les dades dins d'una base de dades. Aquestes sentències no modifiquen l'estructura de la base de dades.
 
 ## INSERT
 Per inserir noves files a una taula.
