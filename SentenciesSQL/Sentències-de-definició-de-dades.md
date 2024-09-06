@@ -3,6 +3,13 @@ Aquestes sentències defineixen l'estructura de la base de dades però no afecte
 
 ## CREATE
 Per crear noves taules, esquemes, índexs, etc.
+
+Sintaxi: `CREATE TABLE nom_de_la_taula (
+    columna1 tipus_de_dada1 [restricció],
+    columna2 tipus_de_dada2 [restricció],
+    ...
+);`
+
 ```sql
 -- Creació de la taula 'Client'
 CREATE TABLE Client (
@@ -43,24 +50,34 @@ Diagrama complet amb les 3 noves taules afegides i les seves relacions:
 
 ## ALTER
 Per modificar l'estructura d'una taula existent.
+
+Sintaxi: `ALTER TABLE nom_de_la_taula
+ACCIO;`
+
 ```sql
 -- Afegir la columna 'Preu' a la taula 'Pizza'
 ALTER TABLE Pizza
 ADD Preu DECIMAL(5, 2) NOT NULL;
+-- Eliminar la columna 'Preu' de la taula 'Pizza'
+ALTER TABLE Pizza
+DROP COLUMN Preu;
 ```
 
 ## DROP
 Per eliminar taules, esquemes, índexs, etc.
+
+Sintaxi: `DROP OBJECTE nom_de_l_objecte;`
+
 ```sql
--- Eliminar la columna 'Preu' de la taula 'Pizza'
-ALTER TABLE Pizza
-DROP COLUMN Preu;
 -- Eliminar la taula 'Composicio' de la base de dades
 DROP TABLE Composicio;
 ```
 
 ## TRUNCATE
 Per eliminar totes les files d'una taula, deixant l'estructura de la taula intacta. No és selectiva.
+
+Sintaxi: `TRUNCATE TABLE nom_de_la_taula;`
+
 ```sql
 -- Eliminar totes les files de la taula 'Composicio'
 TRUNCATE TABLE Composicio;
