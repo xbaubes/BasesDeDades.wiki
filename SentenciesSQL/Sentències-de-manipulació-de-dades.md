@@ -2,6 +2,10 @@ Les sentències de manipulació de dades (Data Manipulation Language -DML-) són
 
 ## INSERT
 Per inserir noves files a una taula.
+
+Sintaxi: `INSERT INTO nom_de_la_taula (columna1, columna2, columna3, ...)
+VALUES (valor1, valor2, valor3, ...);`
+
 ```sql
 -- Inserir una nova pizza
 INSERT INTO Pizza (Nom) 
@@ -18,6 +22,10 @@ VALUES (1, 2, 200);  -- Cal que ID_pizza = 1 i ID_ingredient = 2 existeixin
 
 ## SELECT
 Per recuperar dades de la base de dades.
+
+Sintaxi: `SELECT columna1, columna2, ...
+FROM nom_de_la_taula;`
+
 ```sql
 -- Seleccionar les pizzes amb nom 'Margarita'
 SELECT * FROM Pizza
@@ -39,6 +47,11 @@ GROUP BY p.ID_pizza;
 
 ## UPDATE
 Per actualitzar dades existents en una taula.
+
+Sintaxi: `UPDATE nom_de_la_taula
+SET columna1 = valor1, columna2 = valor2, ...
+WHERE condició;`
+
 ```sql
 -- Actualitzar el nom de l'ingredient amb ID 2
 UPDATE Ingredient
@@ -48,6 +61,10 @@ WHERE ID_ingredient = 2;
 
 ## DELETE
 Per eliminar files existents d'una taula.
+
+Sintaxi: `DELETE FROM nom_de_la_taula
+WHERE condició;`
+
 ```sql
 -- Eliminar la pizza amb ID 1
 DELETE FROM Pizza
