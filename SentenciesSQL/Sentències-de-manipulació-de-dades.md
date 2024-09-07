@@ -11,13 +11,13 @@ VALUES (valor1, valor2, valor3, ...);`
 INSERT INTO Pizza (Nom) 
 VALUES ('Margarita');
 
--- Inserir 2 ingredients
+-- Inserir 3 ingredients
 INSERT INTO Ingredient (Nom) 
-VALUES ('Tomàquet'), ('Mozzarella');
+VALUES ('Tomàquet'), ('Anxova'), ('Mozzarella');
 
--- Insertar una nova composició a la taula 'Composicio'
+-- Inserir 2 composicions
 INSERT INTO Composicio (ID_pizza, ID_ingredient, Quantitat)
-VALUES (1, 2, 200);  -- Cal que ID_pizza = 1 i ID_ingredient = 2 existeixin
+VALUES (1, 1, 150), (1, 3, 200);  -- Cal que ID_pizza = 1 i ID_ingredient = 1 i 3 existeixin
 ```
 
 ![Pizzeria](https://github.com/xbaubes/BasesDeDades/wiki/SentenciesSQL/insert-pizzeria.png)
