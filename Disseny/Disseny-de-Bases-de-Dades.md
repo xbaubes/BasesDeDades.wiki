@@ -16,6 +16,9 @@ Relacions:
 
 ## Model Entitat-Relació (ER) per a aquest sistema
 
+![Pizzeria](https://github.com/xbaubes/BasesDeDades/wiki/Disseny/pizzeria.png)
+
+
 Entitat `Pizza` amb els atributs:
 
 * `ID_pizza`: Clau primària
@@ -35,9 +38,11 @@ Entitat `Composició`: Entre Pizza i Ingredient hi ha una relació molts a molts
 * Té un atribut `Quantitat` per indicar la mesura de l'ingredient.
 
 
-![Pizzeria](https://github.com/xbaubes/BasesDeDades/wiki/SentenciesSQL/pizzeria.png)
+
 
 ## Conversió del model ER a un model relacional
+
+![Pizzeria](https://github.com/xbaubes/BasesDeDades/wiki/SentenciesSQL/pizzeria.png)
 
 Transformem les entitats, les relacions i els atributs del model ER en taules de base de dades.
 
@@ -60,7 +65,7 @@ Composició
 
 **ACTIVITATS**
 
-Per fer el diagrama del model ER pots usar eines online gratuites com: 
+Per fer el diagrama del model ER pots usar eines online gratuïtes com: 
 
 * [Draw.io](https://www.drawio.com/)
 
@@ -72,9 +77,10 @@ Per fer el diagrama del model ER pots usar eines online gratuites com:
 
 "ChatGPT", [chatgpt.com](https://chatgpt.com/)
 
-"SQL For Dummies", [dummies.com](https://www.dummies.com/article/technology/programming-web-design/sql/how-to-design-a-sql-database-160840/)
+"Lucidchart", [lucidchart.com](https://www.lucidchart.com/pages/es/tutorial-de-estructura-y-diseno-de-bases-de-datos)
 
 "QuickDBD", [quickdatabasediagrams.com](https://www.quickdatabasediagrams.com/)
 
-"w3 Schools", [w3schools.com](https://www.w3schools.com/sql/sql_examples.asp)
+"SQL For Dummies", [dummies.com](https://www.dummies.com/article/technology/programming-web-design/sql/how-to-design-a-sql-database-160840/)
 
+"w3 Schools", [w3schools.com](https://www.w3schools.com/sql/sql_examples.asp)
