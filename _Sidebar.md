@@ -10,6 +10,10 @@
 
     - [mediawiki2](mediawiki)
 
+- **[Disseny de Bases de Dades](Disseny)**
+
+  - [Relacionals](Sistemes-de-Gestió-de-Bases-de-Dades-Relacionals)
+
 - **[Sistemes de Gestió de Bases de Dades](Sistemes-de-Gestió-de-Bases-de-Dades)**
 
   - [Relacionals](Sistemes-de-Gestió-de-Bases-de-Dades-Relacionals)
