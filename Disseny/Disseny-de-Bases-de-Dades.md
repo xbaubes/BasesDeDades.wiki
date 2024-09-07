@@ -83,6 +83,8 @@ Descriu com garantir la seguretat de les dades i defineix els permisos d'accés 
 
 ### BIBLIOGRAFIA I WEBGRAFIA
 
+Boada, Miquel
+
 "ChatGPT", [chatgpt.com](https://chatgpt.com/)
 
 "Lucidchart", [lucidchart.com](https://www.lucidchart.com/pages/es/tutorial-de-estructura-y-diseno-de-bases-de-datos)
