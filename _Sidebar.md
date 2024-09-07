@@ -10,9 +10,13 @@
 
     - [mediawiki2](mediawiki)
 
-- **[Sistemes de Gestió de Bases de Dades Relacionals](Sistemes-de-Gestió-de-Bases-de-Dades-Relacionals)**
+- **[Sistemes de Gestió de Bases de Dades](Sistemes-de-Gestió-de-Bases-de-Dades)**
 
-  - [Microsoft SQL Server](Microsoft-SQL-Server)
+  - [Relacionals](Relacionals)
+
+    - [Microsoft SQL Server](Microsoft-SQL-Server)
+
+  - [NoSQL](NoSQL)
 
 - **[Sentències SQL](Sentències-SQL)**
 
