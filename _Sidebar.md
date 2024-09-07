@@ -10,7 +10,7 @@
 
     - [mediawiki2](mediawiki)
 
-- **[Disseny de Bases de Dades](Disseny)**
+- **[Disseny de Bases de Dades](Disseny-de-Bases-de-Dades)**
 
   - [Modelatge Conceptual](Modelatge-Conceptual)
 
