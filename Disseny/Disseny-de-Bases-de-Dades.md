@@ -49,13 +49,37 @@ Transformem les entitats, les relacions i els atributs del model ER en taules de
 
 ---
 
-### ACTIVITATS
-
-Per fer el diagrama del model ER pots usar eines online gratuïtes com: 
+Crea el diagrama del model relacional per cada activitat, pots usar eines online gratuïtes com: 
 
 * [Draw.io](https://www.drawio.com/)
 
 * [Lucidchart](https://www.lucidchart.com/)
+
+### ACTIVITATS
+
+1. **Biblioteca**
+
+Dissenya una base de dades relacional per gestionar el sistema d'una biblioteca. La base de dades ha de ser capaç de gestionar llibres, membres, préstecs i el personal de la biblioteca.
+
+La biblioteca necessita gestionar les següents entitats:
+* Llibres: Cada llibre té un títol, un autor, un gènere, una data de publicació i un identificador únic (ISBN).
+* Membres: Els membres tenen un nom, una adreça, un telèfon i un identificador únic.
+* Préstecs: Els préstecs relacionen els membres amb els llibres que presten, amb dates de préstec i data de devolució.
+* Personal: El personal de la biblioteca té un nom, una funció (ex. bibliotecari, auxiliar) i un identificador únic.
+
+Redacta consultes SQL per realitzar les següents operacions:
+* Recuperar tots els llibres disponibles a la biblioteca.
+* Trobar els llibres que un membre específic s'ha endut com a préstec.
+* Mostrar els membres que han prestat més de 5 llibres en l'últim any.
+* Actualitzar la data de devolució d'un préstec en cas d'extensió.
+
+<!--
+Optimització i Indexos:
+Proposa indexos per millorar el rendiment en les consultes més freqüents.
+
+Seguretat i Permisos:
+Descriu com garantir la seguretat de les dades i defineix els permisos d'accés per a usuaris com bibliotecaris i membres.
+-->
 
 ---
 
