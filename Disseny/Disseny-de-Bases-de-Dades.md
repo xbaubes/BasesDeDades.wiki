@@ -16,54 +16,40 @@ Relacions:
 
 ## Model Entitat-Relació (ER) per a aquest sistema
 
+Entitat `Pizza` amb l'atribut `Nom`.
+
+Entitat `Ingredient` amb l'atribut `Nom`.
+
+Entre Pizza i Ingredient hi ha una relació molts a molts anomenada `Composició`: Una pizza té múltiples ingredients i un ingredient pot estar present a diverses pizzes. Aquesta relació té un atribut `Quantitat` per indicar la mesura de l'ingredient.
+
 ![Pizzeria](https://github.com/xbaubes/BasesDeDades/wiki/Disseny/pizzeria.png)
-
-
-Entitat `Pizza` amb els atributs:
-
-* `ID_pizza`: Clau primària
-
-* `Nom`
-
-Entitat `Ingredient` amb els atributs:
-
-* `ID_ingredient`: Clau primària
-
-* `Nom`
-
-Entitat `Composició`: Entre Pizza i Ingredient hi ha una relació molts a molts. Una pizza té múltiples ingredients i un ingredient pot estar present a diverses pizzes. Això es representa creant una taula intermèdia anomenada Composició.
-
-* Té una clau primària composta per les claus foranes `ID_pizza` i `ID_ingredient` per evitar que es puguin repetir ingredients en una mateixa pizza.
-
-* Té un atribut `Quantitat` per indicar la mesura de l'ingredient.
-
-
-
 
 ## Conversió del model ER a un model relacional
 
-![Pizzeria](https://github.com/xbaubes/BasesDeDades/wiki/SentenciesSQL/pizzeria.png)
-
 Transformem les entitats, les relacions i els atributs del model ER en taules de base de dades.
 
-Pizza
-* ID_pizza (Clau Primària)
+**Pizza**
+* `ID_pizza` (Clau Primària)
 * Nom
 
-Ingredient
-* ID_ingredient (Clau Primària)
+**Ingredient**
+* `ID_ingredient` (Clau Primària)
 * Nom
 
-Composició
-* ID_pizza (Clau Primària, Clau Forana referenciant Pizza)
-* ID_ingredient (Clau Primària, Clau Forana referenciant Ingredient)
+**Composició**
+> Entre Pizza i Ingredient hi ha una relació molts a molts. Això es representa creant una taula intermèdia anomenada Composició.
+* `ID_pizza` (Clau Primària, Clau Forana referenciant Pizza)
+* `ID_ingredient` (Clau Primària, Clau Forana referenciant Ingredient)
+> Té una clau primària composta per les claus foranes ID_pizza i ID_ingredient per evitar que es puguin repetir ingredients en una mateixa pizza.
 * Quantitat
+
+![Pizzeria](https://github.com/xbaubes/BasesDeDades/wiki/SentenciesSQL/pizzeria.png)
 
 ## [Instruccions SQL per a la creació de les taules](https://github.com/xbaubes/BasesDeDades/wiki/Sent%C3%A8ncies-SQL)
 
 ---
 
-**ACTIVITATS**
+### ACTIVITATS
 
 Per fer el diagrama del model ER pots usar eines online gratuïtes com: 
 
@@ -73,7 +59,7 @@ Per fer el diagrama del model ER pots usar eines online gratuïtes com:
 
 ---
 
-**BIBLIOGRAFIA I WEBGRAFIA**
+### BIBLIOGRAFIA I WEBGRAFIA
 
 "ChatGPT", [chatgpt.com](https://chatgpt.com/)
 
