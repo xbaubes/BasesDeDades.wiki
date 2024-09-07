@@ -68,7 +68,7 @@ Crea les instruccions SQL necessàries per a la creació de les següents taules
 Redacta consultes SQL per efectuar les següents operacions:
 * Recuperar tots els llibres de la biblioteca.
 * Trobar els llibres que un membre específic (ID=1) s'ha endut com a préstec.
-* Mostrar els usuaris que han demanat en préstec més de 5 llibres.
+* Mostrar els usuaris que han demanat en préstec més de 5 llibres. Agrupa per usuari amb `GROUP BY` i filtra'n els resultats amb `HAVING`.
 * Actualitzar la data de devolució d'un préstec específic (ID=1) amb data d'avui. Pots usar `CURRENT_DATE`.
 
 <!--
