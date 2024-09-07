@@ -59,7 +59,11 @@ Per crear els diagrames requerits a cada activitat, pots usar eines online gratu
 
 ### ACTIVITATS
 
-1. **Biblioteca:** Dissenya una base de dades relacional per gestionar el sistema d'una biblioteca. La base de dades ha de ser capaç de gestionar llibres, usuaris, préstecs i el personal de la biblioteca.
+1. **Pizzeria:** Modifiquem el model ER de la Pizzeria per poder registrar la mida de la pizza. Quina relació tindria amb Pizza? I si volem tenir un preu diferent segons pizza i mida?
+
+2. **Empresa:** Volem tenir un control dels treballadors d'una empresa. Hem de poder guardar quin és el cap de cada un dels treballadors i, de cada cap, tots els treballadors que depenen d'ell. De cada treballador emmagatzemarem el seu DNI, el número de la seguretat social, el seu nom i la categoria a què pertany. Cada categoria té associat un sou base. Un treballador només pot pertànyer a una categoria.
+
+5. **Biblioteca:** Dissenya una base de dades relacional per gestionar el sistema d'una biblioteca. La base de dades ha de ser capaç de gestionar llibres, usuaris, préstecs i el personal de la biblioteca.
 
 Crea les instruccions SQL necessàries per a la creació de les següents taules:
 * Llibres: Cada llibre té un títol, un autor, un gènere, una data de publicació i un identificador únic (ISBN).
