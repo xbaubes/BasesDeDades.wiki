@@ -10,12 +10,6 @@
 
     - [mediawiki2](mediawiki)
 
-- **[Disseny de Bases de Dades](Disseny-de-Bases-de-Dades)**
-
-  - [Modelatge Conceptual](Modelatge-Conceptual)
-
-  - [Modelatge Lògic](Modelatge-Logic)
-
 - **[Sistemes de Gestió de Bases de Dades](Sistemes-de-Gestió-de-Bases-de-Dades)**
 
   - [Relacionals](Sistemes-de-Gestió-de-Bases-de-Dades-Relacionals)
@@ -23,6 +17,12 @@
     - [Microsoft SQL Server](Microsoft-SQL-Server)
 
   - [NoSQL](Sistemes-de-Gestió-de-Bases-de-Dades-NoSQL)
+
+- **[Disseny de Bases de Dades](Disseny-de-Bases-de-Dades)**
+
+  - [Modelatge Conceptual](Modelatge-Conceptual)
+
+  - [Modelatge Lògic](Modelatge-Logic)
 
 - **[Sentències SQL](Sentències-SQL)**
 
