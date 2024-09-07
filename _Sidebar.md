@@ -20,10 +20,6 @@
 
 - **[Disseny de Bases de Dades](Disseny-de-Bases-de-Dades)**
 
-  - [Modelatge Conceptual](Modelatge-Conceptual)
-
-  - [Modelatge Lògic](Modelatge-Logic)
-
 - **[Sentències SQL](Sentències-SQL)**
 
   - [Definició de dades](Sentències-de-definició-de-dades)
