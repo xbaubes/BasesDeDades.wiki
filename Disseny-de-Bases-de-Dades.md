@@ -39,7 +39,7 @@ Entitat `Composició`: Entre Pizza i Ingredient hi ha una relació molts a molts
 
 ## Conversió del model ER a un model relacional
 
-Transformem les entitats, les relacions i els atributs del model ER en taules de base de dades
+Transformem les entitats, les relacions i els atributs del model ER en taules de base de dades.
 
 Pizza
 * ID_pizza (Clau Primària)
