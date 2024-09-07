@@ -49,7 +49,7 @@ Transformem les entitats, les relacions i els atributs del model ER en taules de
 
 ---
 
-Crea el diagrama del model relacional per cada activitat, pots usar eines online gratuïtes com: 
+Per crear els diagrames requerits a cada activitat, pots usar eines online gratuïtes com: 
 
 * [Draw.io](https://www.drawio.com/)
 
@@ -59,7 +59,7 @@ Crea el diagrama del model relacional per cada activitat, pots usar eines online
 
 1. **Biblioteca:** Dissenya una base de dades relacional per gestionar el sistema d'una biblioteca. La base de dades ha de ser capaç de gestionar llibres, usuaris, préstecs i el personal de la biblioteca.
 
-La biblioteca necessita gestionar les següents entitats:
+Crea les instruccions SQL necessàries per a la creació de les següents taules:
 * Llibres: Cada llibre té un títol, un autor, un gènere, una data de publicació i un identificador únic (ISBN).
 * Usuaris: Els usuaris tenen un nom, una adreça, un telèfon i un identificador únic.
 * Préstecs: Els préstecs relacionen els usuaris amb els llibres que demanen en préstec, amb data de préstec i de devolució.
