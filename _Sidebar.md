@@ -12,7 +12,9 @@
 
 - **[Disseny de Bases de Dades](Disseny)**
 
-  - [Relacionals](Sistemes-de-Gestió-de-Bases-de-Dades-Relacionals)
+  - [Modelatge Conceptual](Modelatge-Conceptual)
+
+  - [Modelatge Lògic](Modelatge-Logic)
 
 - **[Sistemes de Gestió de Bases de Dades](Sistemes-de-Gestió-de-Bases-de-Dades)**
 
