@@ -40,6 +40,7 @@ Transformem les entitats, les relacions i els atributs del model ER en taules de
 > Entre Pizza i Ingredient hi ha una relació molts a molts. Això es representa creant una taula intermèdia anomenada Composició.
 * `ID_pizza` (Clau Primària, Clau Forana referenciant Pizza)
 * `ID_ingredient` (Clau Primària, Clau Forana referenciant Ingredient)
+> La referència a una taula es guarda com a clau forana al costat "molts" de la relació.
 > Té una clau primària composta per les claus foranes ID_pizza i ID_ingredient per evitar que es puguin repetir ingredients en una mateixa pizza.
 * Quantitat
 
