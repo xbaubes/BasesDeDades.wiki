@@ -20,6 +20,8 @@ INSERT INTO Composicio (ID_pizza, ID_ingredient, Quantitat)
 VALUES (1, 2, 200);  -- Cal que ID_pizza = 1 i ID_ingredient = 2 existeixin
 ```
 
+![Pizzeria](https://github.com/xbaubes/BasesDeDades/wiki/SentenciesSQL/insert-pizzeria.png)
+
 ## SELECT
 Per recuperar dades de la base de dades.
 
@@ -30,20 +32,30 @@ FROM nom_de_la_taula;`
 -- Seleccionar les pizzes amb nom 'Margarita'
 SELECT * FROM Pizza
 WHERE Nom = 'Margarita';
+```
 
+![Pizzeria](https://github.com/xbaubes/BasesDeDades/wiki/SentenciesSQL/select1-pizzeria.png)
+
+```sql
 -- Mostrar la composició de la pizza amb ID 1, incloent noms d'ingredients i quantitats
 SELECT p.Nom AS Pizza, i.Nom AS Ingredient, c.Quantitat
 FROM Composicio c
 JOIN Pizza p ON c.ID_pizza = p.ID_pizza
 JOIN Ingredient i ON c.ID_ingredient = i.ID_ingredient
 WHERE p.ID_pizza = 1;
+```
 
+![Pizzeria](https://github.com/xbaubes/BasesDeDades/wiki/SentenciesSQL/select2-pizzeria.png)
+
+```sql
 -- Comptar el nombre d'ingredients per cada pizza
 SELECT p.ID_pizza, p.Nom AS Pizza, COUNT(c.ID_ingredient) AS Nombre_ingredients
 FROM Composicio c
 JOIN Pizza p ON c.ID_pizza = p.ID_pizza
 GROUP BY p.ID_pizza;
 ```
+
+![Pizzeria](https://github.com/xbaubes/BasesDeDades/wiki/SentenciesSQL/select3-pizzeria.png)
 
 ## UPDATE
 Per actualitzar dades existents en una taula.
