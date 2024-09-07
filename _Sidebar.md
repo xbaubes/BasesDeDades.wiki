@@ -12,11 +12,11 @@
 
 - **[Sistemes de Gestió de Bases de Dades](Sistemes-de-Gestió-de-Bases-de-Dades)**
 
-  - [Relacionals](Relacionals)
+  - [Relacionals](Sistemes-de-Gestió-de-Bases-de-Dades-Relacionals)
 
     - [Microsoft SQL Server](Microsoft-SQL-Server)
 
-  - [NoSQL](NoSQL)
+  - [NoSQL](Sistemes-de-Gestió-de-Bases-de-Dades-NoSQL)
 
 - **[Sentències SQL](Sentències-SQL)**
 
