@@ -114,6 +114,7 @@ Si des del menú de l'esquerre expandim el contingut de la base de dades Geograf
 
 ![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/diagram-geografia.png)
 
+Per veure ràpidament el contingut d'una taula podem usar "Select Top 1000 Rows" fent click dret sobre la taula. Aquest ordre genera una consulta SQL per mostrar les primeres 1000 files d'una taula"
 
 ![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/viewTable-geografia.png)
 ![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/showResults-geografia.png)
