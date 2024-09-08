@@ -1,6 +1,6 @@
 ![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/Microsoft-SQL-Server.png)
 
-## Instal·lació
+## Instal·lació i configuració
 
 https://www.microsoft.com/en-us/sql-server/sql-server-downloads
 
