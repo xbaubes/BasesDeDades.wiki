@@ -8,6 +8,8 @@ Diferents versions gratuïtes
 Developer: Inclou totes les funcionalitats de la versió completa (Enterprise) per a ser usat exclusivament per desenvolupament, no és legal usar-la a producció.
 Express: Funcionalitats limitades en l'ús del processador, la RAM i la mida de la base de dades. Suficient per petits projectes i aplicacions.
 
+![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/sscm.png)
+
 Farem una instal·lació "Custom".
 
 instal·lador "SQL Server Installation Center"
