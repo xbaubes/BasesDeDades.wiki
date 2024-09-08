@@ -22,7 +22,7 @@ Entitat `Ingredient` amb l'atribut `Nom`.
 
 Entre Pizza i Ingredient hi ha una relació molts a molts anomenada `Composició`: Una pizza té múltiples ingredients i un ingredient pot estar present a diverses pizzes. Aquesta relació té un atribut `Quantitat` per indicar la mesura de l'ingredient.
 
-![Pizzeria](https://github.com/xbaubes/BasesDeDades/wiki/Disseny/pizzeria.png)
+![Pizzeria](https://github.com/xbaubes/BasesDeDades/wiki/Disseny/er-pizzeria.png)
 
 ## Conversió del model ER a un model relacional
 
@@ -63,10 +63,9 @@ Per crear els diagrames requerits a cada activitat, pots usar eines online gratu
 
 2. **Empresa:** Volem tenir un control dels treballadors d'una empresa. Hem de poder guardar quin és el cap de cada un dels treballadors i, de cada cap, tots els treballadors que depenen d'ell. De cada treballador emmagatzemarem el seu DNI, el número de la seguretat social, el seu nom i la categoria a què pertany. Cada categoria té associat un sou base. Un treballador només pot pertànyer a una categoria. Crea el model ER i el model relacional.
 
-3. **Lliga professional de futbol:** Converteix aquest model ER a relacional:
+3. **Lliga professional de futbol:** Converteix aquest model ER a relacional i fes-ne les instruccions SQL per crear-ne la base de dades:
 
-
-
+![Pizzeria](https://github.com/xbaubes/BasesDeDades/wiki/Disseny/lliga.png)
 
 4. **Biblioteca:** Dissenya una base de dades relacional per gestionar el sistema d'una biblioteca. La base de dades ha de ser capaç de gestionar llibres, usuaris, préstecs i el personal de la biblioteca.
 
