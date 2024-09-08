@@ -66,7 +66,7 @@ Per crear els diagrames requerits a cada activitat, pots usar eines online gratu
 
 3. **Lliga professional de futbol:** Converteix aquest model ER a relacional i fes-ne les instruccions SQL per crear-ne la base de dades:
 
-![Pizzeria](https://github.com/xbaubes/BasesDeDades/wiki/Disseny/lliga.png)
+![Lliga](https://github.com/xbaubes/BasesDeDades/wiki/Disseny/lliga.png)
 
 Amb aquest disseny es pot saber els partits concrets que un jugador ha disputat? Es pot saber amb quin equip jugava una temporada concreta? Justifica-ho.
 
