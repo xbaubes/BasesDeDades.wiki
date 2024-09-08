@@ -130,8 +130,6 @@ Per veure ràpidament el contingut d'una taula podem usar "Select Top 1000 Rows"
 
 **BIBLIOGRAFIA I WEBGRAFIA**
 
-"ChatGPT", [chatgpt.com](https://chatgpt.com/)
+"SQLSERVER TUTORIAL.NET", [sqlservertutorial.net](https://www.sqlservertutorial.net/)
 
-"QuickDBD", [quickdatabasediagrams.com](https://www.quickdatabasediagrams.com/)
-
-"w3 Schools", [w3schools.com](https://www.w3schools.com/sql/sql_examples.asp)
+"tutorialspoint", [tutorialspoint.com](https://www.tutorialspoint.com/ms_sql_server/index.htm)
