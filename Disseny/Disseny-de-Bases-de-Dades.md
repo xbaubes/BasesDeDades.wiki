@@ -67,8 +67,9 @@ Per crear els diagrames requerits a cada activitat, pots usar eines online gratu
 
 ![Pizzeria](https://github.com/xbaubes/BasesDeDades/wiki/Disseny/lliga.png)
 
-Amb aquest disseny es pot saber els partits concrets que un jugador ha disputat? Justifica-ho.
-Amb aquest disseny un equip pot disputar partits a diferents divisions una mateixa temporada? Justifica-ho. 
+Amb aquest disseny es pot saber els partits concrets que un jugador ha disputat? Es pot saber amb quin equip jugava una temporada concreta? Justifica-ho.
+
+Amb aquest disseny es pot saber els partits concrets que un equip ha disputat? Un equip podria disputar partits a diferents divisions una mateixa temporada? Justifica-ho. 
 
 4. **Biblioteca:** Dissenya una base de dades relacional per gestionar el sistema d'una biblioteca. La base de dades ha de ser capaç de gestionar llibres, usuaris, préstecs i el personal de la biblioteca.
 
