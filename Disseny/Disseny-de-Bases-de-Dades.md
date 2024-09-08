@@ -58,7 +58,7 @@ Per crear els diagrames requerits a cada activitat, pots usar eines online gratu
 
 ### ACTIVITATS
 
-1. **Pizzeria:** Modifiquem el model ER de la Pizzeria per poder registrar la mida de la pizza. Quina relació tindria amb Pizza? I si volem tenir un preu diferent segons pizza i mida?
+1. **Pizzeria:** Modifiquem el model ER de la Pizzeria. Volem poder registrar la mida de la pizza. Com ho faríem? Quina relació tindria amb Pizza? I si volem tenir un preu diferent segons pizza i mida?
 
 2. **Empresa:** Volem tenir un control dels treballadors d'una empresa. Hem de poder guardar quin és el cap de cada un dels treballadors i, de cada cap, tots els treballadors que depenen d'ell. De cada treballador emmagatzemarem el seu DNI, el número de la seguretat social, el seu nom i la categoria a què pertany. Cada categoria té associat un sou base. Un treballador només pot pertànyer a una categoria. Crea el model ER i el model relacional.
 
