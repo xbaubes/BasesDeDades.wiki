@@ -110,8 +110,7 @@ GO
 
 
 
-
-"Database Diagrams"
+Si des del menú de l'esquerre expandim el contingut de la base de dades Geografia podrem accedir a l'eina per la generació de diagrames: "Database Diagrams"
 
 ![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/diagram-geografia.png)
 
