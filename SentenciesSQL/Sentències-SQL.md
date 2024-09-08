@@ -21,7 +21,7 @@ Cada registre de `Composicio` representa una combinació única de pizza i ingre
 
 ![Pizzeria](https://github.com/xbaubes/BasesDeDades/wiki/SentenciesSQL/pizzeria.png)
 
-Aquest és l'esquema SQL per crear una base de dades anomenada `Pizzeria` amb les taules `Pizza`, `Ingredient` i `Composicio`.
+Aquest és l'esquema SQL (MySQL) per crear una base de dades anomenada `Pizzeria` amb les taules `Pizza`, `Ingredient` i `Composicio`.
 
 ```sql
 -- Creació de la base de dades Pizzeria
