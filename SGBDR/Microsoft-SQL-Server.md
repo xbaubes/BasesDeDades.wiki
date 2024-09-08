@@ -4,7 +4,11 @@
 
 https://www.microsoft.com/en-us/sql-server/sql-server-downloads
 
-Versió "Developer" que és una versió completa gratuïta però que no permet usar-la a producció.
+Diferents versions gratuïtes
+Developer: Inclou totes les funcionalitats de la versió completa (Enterprise) per a ser usat exclusivament per desenvolupament, no és legal usar-la a producció.
+Express: Funcionalitats limitades en l'ús del processador, la RAM i la mida de la base de dades. Suficient per petits projectes i aplicacions.
+
+Farem una instal·lació "Custom" 
 
 Instal·lar "SQL Server Management Studio".
 Podem fer-ho des de l'instal·lador: "SQL Server Installation Center".
@@ -13,22 +17,11 @@ Cal desactivar la verificació SSL per la connexió a SQL Server ja que no tenim
 
 ![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/SSLverification.png)
 
-sdfghjk
-asdfg
-asdf
+SQL Server Configuration Manager
+És una eina administrativa proporcionada per Microsoft SQL Server que serveix per gestionar i configurar els components del servidor SQL. Per exemple, ens permet gestionar els serveis SQL Server, iniciant-los, aturant-los, pausant-los o reiniciant-los.
 
-asdfgh
-asdfgh
+![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/sscm.png)
 
-asdfgthju
-sagfrhyjui
-
-ashyjui
-asdfghjuk
-ASDFGHJUK
-
-
-ASDGTFP
 
 ![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/createDB.png)
 ![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/useSQLtables.png)
