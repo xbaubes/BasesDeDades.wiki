@@ -46,8 +46,14 @@ proporciona un llistat exhaustiu de totes les taules i vistes presents a la base
 
 
 
-GO...
-El GO és una instrucció específica de SQL Server que indica el final d'un lot de comandes SQL, permetent la seva execució com a grup i facilitant la gestió de transaccions i el processament de comandes.
+Per aquestes comandes d'exemple utilitzarem GO. GO és una instrucció específica de SQL Server que indica el final d'un lot de comandes SQL. Permet l'execució d'aquestes comandes com a grup, facilitant així la gestió de transaccions i el processament de les ordres SQL.
+
+
+
+
+
+
+
 
 
 ### 1. Crear la Base de Dades
