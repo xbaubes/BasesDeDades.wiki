@@ -8,10 +8,25 @@ Diferents versions gratuïtes
 Developer: Inclou totes les funcionalitats de la versió completa (Enterprise) per a ser usat exclusivament per desenvolupament, no és legal usar-la a producció.
 Express: Funcionalitats limitades en l'ús del processador, la RAM i la mida de la base de dades. Suficient per petits projectes i aplicacions.
 
-Farem una instal·lació "Custom" 
+Farem una instal·lació "Custom".
 
+instal·lador "SQL Server Installation Center"
+Algunes característiques de les que us en recomano la configuració:
+- Acceptem les actualitzacions de "Microsoft Update".
+- A "Install Rules" ens indica que per poder-se connectar externament al nostre SQL Server hauríem d'obrir ports, al utilitzar-lo com a entorn de desenvolupament no serà necessari obrir-los.
+- "Instance Configuration": Indiquem el nom de la instància de SQL Server que estem instal·lant. Una instància de SQL Server és una instal·lació independent del motor de bases de dades, que permet executar múltiples servidors SQL en un mateix equip amb configuracions i bases de dades separades.
+- "Database Engine Configuration": A la pestanya "Server Configuration" seleccionem "Mixed Mode", això ens premetrà crear usuaris a la base de dades. També crearà l'usuari System Administrator (sa).
+
+<!--
+password:
+xavier
+-->
+
+![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/ssic.png)
+
+Instal·lem SQL Server des de l'
 Instal·lar "SQL Server Management Studio".
-Podem fer-ho des de l'instal·lador: "SQL Server Installation Center".
+
 
 Cal desactivar la verificació SSL per la connexió a SQL Server ja que no tenim certificat:
 
