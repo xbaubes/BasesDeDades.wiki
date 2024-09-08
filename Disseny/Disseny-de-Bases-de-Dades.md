@@ -48,7 +48,7 @@ En una relació "un a molts" la referència a la taula "un" es guarda com a clau
 
 ## Instruccions SQL per a la creació de les taules
 
-Trobaràs la conversió d'aquest model a l'apartat [SQL](https://github.com/xbaubes/BasesDeDades/wiki/Sent%C3%A8ncies-SQL)
+Trobaràs la conversió d'aquest model a l'apartat [SQL](https://github.com/xbaubes/BasesDeDades/wiki/Sent%C3%A8ncies-SQL).
 
 ---
 
