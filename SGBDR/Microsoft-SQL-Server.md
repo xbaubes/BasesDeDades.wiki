@@ -42,19 +42,9 @@ proporciona un llistat exhaustiu de totes les taules i vistes presents a la base
 
 
 
-## Creació de la base de dades, les taules i inserció de dades amb SQL
-
-
+## Creació de la base de dades i comandes bàsiques SQL
 
 Per aquestes comandes d'exemple utilitzarem GO. GO és una instrucció específica de SQL Server que indica el final d'un lot de comandes SQL. Permet l'execució d'aquestes comandes com a grup, facilitant així la gestió de transaccions i el processament de les ordres SQL.
-
-
-
-
-
-
-
-
 
 ### 1. Crear la Base de Dades
 ```sql
@@ -111,11 +101,6 @@ INSERT INTO Muntanyes (Nom, Altura, ID_Pais) VALUES
 GO
 ```
 
-
-
-
-
-
 Si des del menú de l'esquerre expandim el contingut de la base de dades Geografia podrem accedir a l'eina per la generació de diagrames: "Database Diagrams"
 
 ![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/diagram-geografia.png)
@@ -124,7 +109,6 @@ Per veure ràpidament el contingut d'una taula podem usar "Select Top 1000 Rows"
 
 ![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/viewTable-geografia.png)
 ![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/showResults-geografia.png)
-
 
 ---
 
