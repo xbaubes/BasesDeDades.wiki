@@ -53,10 +53,10 @@ El GO és una instrucció específica de SQL Server que indica el final d'un lot
 ### 1. Crear la Base de Dades
 ```sql
 -- Crear la base de dades
-CREATE DATABASE GeografiaDB;
+CREATE DATABASE Geografia;
 GO
 -- Seleccionar la base de dades
-USE GeografiaDB;
+USE Geografia;
 GO
 ```
 
@@ -97,10 +97,10 @@ GO
 INSERT INTO Muntanyes (Nom, Altura, ID_Pais) VALUES
 ('Mont Blanc', 4807, 2),
 ('Everest', 8848, 5),
-('K2', 8611, 8),
+('K2', 8611, 7),
 ('Pica d’Estats', 3143, 1),
 ('Makalu', 8485, 5),
-('Vinson', 4892, 8),
+('Vinson', 4892, 7),
 ('Mont Fuji', 3776, 6);
 GO
 ```
@@ -111,13 +111,13 @@ GO
 
 
 
+"Database Diagrams"
+
+![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/diagram-geografia.png)
 
 
-
-
-
-
-
+![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/viewTable-geografia.png)
+![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/showResults-geografia.png)
 
 
 ---
