@@ -9,7 +9,11 @@ Versió "Developer" que és una versió completa gratuïta però que no permet u
 Instal·lar "SQL Server Management Studio".
 Podem fer-ho des de l'instal·lador: "SQL Server Installation Center".
 
- Cal desactivar la verificació SSL per la connexió a SQL Server ja que no tenim certificat:   `[image]
+Cal desactivar la verificació SSL per la connexió a SQL Server ja que no tenim certificat:
+![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/SSLverification.png)
+
+![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/createDB.png)
+![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/useSQLtables.png)
 
 clicka  "Refresh" i veuràs les taules creades
 també pots revisar-les amb sql:
