@@ -102,9 +102,9 @@ Boada, Miquel
 
 "ChatGPT", [chatgpt.com](https://chatgpt.com/)
 
-"Lucidchart", [lucidchart.com](https://www.lucidchart.com/pages/es/tutorial-de-estructura-y-diseno-de-bases-de-datos)
-
 "QuickDBD", [quickdatabasediagrams.com](https://www.quickdatabasediagrams.com/)
+
+"Lucidchart", [lucidchart.com](https://www.lucidchart.com/pages/es/tutorial-de-estructura-y-diseno-de-bases-de-datos)
 
 "SQL For Dummies", [dummies.com](https://www.dummies.com/article/technology/programming-web-design/sql/how-to-design-a-sql-database-160840/)
 
