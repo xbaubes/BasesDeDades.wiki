@@ -40,6 +40,86 @@ SELECT * FROM INFORMATION_SCHEMA.TABLES;
 proporciona un llistat exhaustiu de totes les taules i vistes presents a la base de dades actual. Aquesta instrucció recupera informació com el nom de la base de dades (TABLE_CATALOG), l'esquema al qual pertany cada taula o vista (TABLE_SCHEMA), el nom de l'objecte (TABLE_NAME), i el tipus d'objecte (TABLE_TYPE), indicant si és una taula (BASE TABLE) o una vista (VIEW). Així, aquesta consulta és útil per obtenir una visió general de l'estructura de la base de dades, facilitant la comprensió de quins objectes estan disponibles i la seva organització.
 És una comanda standard SQL.
 
+
+
+## Creació de taules i inserció de dades
+
+
+
+GO...
+El GO és una instrucció específica de SQL Server que indica el final d'un lot de comandes SQL, permetent la seva execució com a grup i facilitant la gestió de transaccions i el processament de comandes.
+
+
+### 1. Crear la Base de Dades
+```sql
+-- Crear la base de dades
+CREATE DATABASE GeografiaDB;
+GO
+-- Seleccionar la base de dades
+USE GeografiaDB;
+GO
+```
+
+### 2. Crear les Taules
+```sql
+-- Crear la taula Països
+CREATE TABLE Paisos (
+    ID_Pais INT IDENTITY(1,1) PRIMARY KEY,
+    Nom NVARCHAR(100) NOT NULL,
+    Poblacio BIGINT,
+    Area INT
+);
+GO
+-- Crear la taula Muntanyes
+CREATE TABLE Muntanyes (
+    ID_Muntanya INT IDENTITY(1,1) PRIMARY KEY,
+    Nom NVARCHAR(100) NOT NULL,
+    Altura INT,
+    ID_Pais INT,
+    FOREIGN KEY (ID_Pais) REFERENCES Paisos(ID_Pais)
+);
+GO
+```
+
+### 3. Afegir dades a les Taules
+```sql
+-- Afegir paisos
+INSERT INTO Paisos (Nom, Poblacio, Area) VALUES
+('Espanya', 47450795, 505992),
+('França', 65273511, 551695),
+('Itàlia', 60244646, 301340),
+('Estats Units', 331002651, 9372610),
+('Xina', 1439323776, 9596961),
+('Japó', 126476461, 377975),
+('Pakistan', 220892331, 881913); 
+GO
+-- Afegir muntanyes
+INSERT INTO Muntanyes (Nom, Altura, ID_Pais) VALUES
+('Mont Blanc', 4807, 2),
+('Everest', 8848, 5),
+('K2', 8611, 8),
+('Pica d’Estats', 3143, 1),
+('Makalu', 8485, 5),
+('Vinson', 4892, 8),
+('Mont Fuji', 3776, 6);
+GO
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ---
 
 **BIBLIOGRAFIA I WEBGRAFIA**
