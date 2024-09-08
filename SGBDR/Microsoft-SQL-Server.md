@@ -2,13 +2,14 @@
 
 ## Instal·lació i configuració
 
+Podem descarregar-lo des de la pàgina oficial:
 https://www.microsoft.com/en-us/sql-server/sql-server-downloads
 
 Diferents versions gratuïtes
 Developer: Inclou totes les funcionalitats de la versió completa (Enterprise) per a ser usat exclusivament per desenvolupament, no és legal usar-la a producció.
 Express: Funcionalitats limitades en l'ús del processador, la RAM i la mida de la base de dades. Suficient per petits projectes i aplicacions.
 
-![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/sscm.png)
+
 
 Farem una instal·lació "Custom".
 
@@ -26,9 +27,17 @@ xavier
 
 ![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/ssic.png)
 
+
+
+
+
+sqlcmd és una eina de línia de comandes de SQL Server que permet executar instruccions i scripts SQL directament des del terminal o la consola.
+
+
+
 Instal·lem SQL Server des de l'
 Instal·lar "SQL Server Management Studio".
-
+amb interfície gràfica
 
 Cal desactivar la verificació SSL per la connexió a SQL Server ja que no tenim certificat:
 
@@ -50,6 +59,29 @@ SELECT * FROM INFORMATION_SCHEMA.TABLES;
 proporciona un llistat exhaustiu de totes les taules i vistes presents a la base de dades actual. Aquesta instrucció recupera informació com el nom de la base de dades (TABLE_CATALOG), l'esquema al qual pertany cada taula o vista (TABLE_SCHEMA), el nom de l'objecte (TABLE_NAME), i el tipus d'objecte (TABLE_TYPE), indicant si és una taula (BASE TABLE) o una vista (VIEW). Així, aquesta consulta és útil per obtenir una visió general de l'estructura de la base de dades, facilitant la comprensió de quins objectes estan disponibles i la seva organització.
 És una comanda standard SQL.
 
+sqlcmd:
+```bash
+sqlcmd -?
+mostra l'ajuda i les opcions disponibles per a la línia de comandes sqlcmd
+
+Comprova la versió SQL Server del servidor:
+sqlcmd -S NOM_DEL_SERVIDOR\INSTÀNCIA -U NOM_USUARI -P CONTRASENYA
+per exemple:
+sqlcmd -S localhost\SQLExpress -U sa -P 12345 -Q "SELECT @@VERSION"
+
+com que usem una instància fem: servidor\nom de la instància
+
+usem comandes SQL:
+sqlcmd -S localhost\SQLExpress -U sa -P 12345
+
+CREATE DATABASE DBdesdeCMD;
+GO
+SELECT name FROM sys.databases;
+GO
+```
+
+Hem d'indicar el 
+Podem identificar-nos usant "Windows Authenticaction" usant el nostre usauri del sistema operatiu o "SQL Server Authentication" amb l'uasuari sa que hem creat durant la instal·lació.
 
 
 ## Creació de la base de dades i comandes bàsiques SQL
