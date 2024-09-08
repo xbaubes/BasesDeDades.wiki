@@ -42,7 +42,7 @@ proporciona un llistat exhaustiu de totes les taules i vistes presents a la base
 
 
 
-## Creació de taules i inserció de dades
+## Creació de la base de dades, les taules i inserció de dades amb SQL
 
 
 
