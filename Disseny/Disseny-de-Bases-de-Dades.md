@@ -37,12 +37,11 @@ Transformem les entitats, les relacions i els atributs del model ER en taules de
 * Nom
 
 **Composició**
-> Entre Pizza i Ingredient hi ha una relació molts a molts. Això es representa creant una taula intermèdia anomenada Composició.
+> Entre Pizza i Ingredient hi ha una relació molts a molts. Això es converteix en una taula intermèdia anomenada Composició que conté les referències a les taules Pizza i Ingredient.
+En una relació "un a molts" la referència a la taula "un" es guarda com a clau forana al costat "molts" de la relació.
 * `ID_pizza` (Clau Primària, Clau Forana referenciant Pizza)
 * `ID_ingredient` (Clau Primària, Clau Forana referenciant Ingredient)
-> La referència a una taula es guarda com a clau forana al costat "molts" de la relació.
-
-> Té una clau primària composta per les claus foranes ID_pizza i ID_ingredient per evitar que es puguin repetir ingredients en una mateixa pizza.
+> Té una clau primària composta per les claus foranes ID_pizza i ID_ingredient per evitar que es puguin repetir ingredients en una mateixa pizza, ja que la clau primària ha de ser única.
 * Quantitat
 
 ![Pizzeria](https://github.com/xbaubes/BasesDeDades/wiki/SentenciesSQL/pizzeria.png)
