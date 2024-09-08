@@ -14,7 +14,7 @@ Relacions:
 
 * Cada ingredient pot estar associat a múltiples pizzes.
 
-## Model Entitat-Relació (ER) per a aquest sistema
+## Model Entitat-Relació (ER)
 
 Entitat `Pizza` amb l'atribut `Nom`.
 
