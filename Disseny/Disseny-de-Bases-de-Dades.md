@@ -67,6 +67,8 @@ Per crear els diagrames requerits a cada activitat, pots usar eines online gratu
 
 ![Pizzeria](https://github.com/xbaubes/BasesDeDades/wiki/Disseny/lliga.png)
 
+Amb aquest disseny es pot saber els partits concrets que un jugador ha disputat? Justifica-ho.
+
 4. **Biblioteca:** Dissenya una base de dades relacional per gestionar el sistema d'una biblioteca. La base de dades ha de ser capaç de gestionar llibres, usuaris, préstecs i el personal de la biblioteca.
 
 Crea les instruccions SQL necessàries per a la creació de les següents taules:
