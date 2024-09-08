@@ -2,7 +2,7 @@ Les sentències de definició de dades (Data Definition Language -DDL-) són ins
 Aquestes sentències defineixen l'estructura de la base de dades però no afecten les dades contingudes.
 
 ## CREATE
-Per crear noves taules, esquemes, índexs, etc.
+Per crear noves taules, esquemes, índexs, etc. (MySQL)
 
 Sintaxi: `CREATE TABLE nom_de_la_taula (
     columna1 tipus_de_dada1 [restricció],
