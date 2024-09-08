@@ -10,7 +10,25 @@ Instal·lar "SQL Server Management Studio".
 Podem fer-ho des de l'instal·lador: "SQL Server Installation Center".
 
 Cal desactivar la verificació SSL per la connexió a SQL Server ja que no tenim certificat:
+
 ![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/SSLverification.png)
+
+sdfghjk
+asdfg
+asdf
+
+asdfgh
+asdfgh
+
+asdfgthju
+sagfrhyjui
+
+ashyjui
+asdfghjuk
+ASDFGHJUK
+
+
+ASDGTFP
 
 ![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/createDB.png)
 ![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/useSQLtables.png)
