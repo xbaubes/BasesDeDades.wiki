@@ -58,7 +58,7 @@ Per crear els diagrames requerits a cada activitat, pots usar eines online gratu
 
 * [Lucidchart](https://www.lucidchart.com/)
 
-### ACTIVITATS
+**ACTIVITATS**
 
 1. **Pizzeria:** Modifiquem el model ER de la Pizzeria. Volem poder registrar la mida de la pizza. Com ho faríem? Quina relació tindria amb Pizza? I si volem tenir un preu diferent segons pizza i mida?
 
@@ -96,7 +96,7 @@ Descriu com garantir la seguretat de les dades i defineix els permisos d'accés 
 
 ---
 
-### BIBLIOGRAFIA I WEBGRAFIA
+**BIBLIOGRAFIA I WEBGRAFIA**
 
 Boada, Miquel
 
