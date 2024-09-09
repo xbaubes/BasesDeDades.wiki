@@ -27,6 +27,8 @@ password:
 xavier
 -->
 
+## Terminal
+
 Al finalitzar la instal·lació en provarem el funcionament des de la terminal amb **sqlcmd**.
 sqlcmd és una eina de línia de comandes de SQL Server que permet executar instruccions i scripts SQL directament des del terminal o la consola.
 
@@ -60,6 +62,8 @@ SELECT name FROM sys.databases;
 GO
 ```
 
+## SQL Server Management Studio
+
 Per poder treballar amb interfície gràfica, des de l'instal·lador d'SQL Server, instal·lem **SQL Server Management Studio**.
 
 Finalitzada la instal·lació l'obrim i ens identifiquem. Podem identificar-nos usant "Windows Authenticaction" usant el nostre usuari del sistema operatiu o "SQL Server Authentication" amb l'usuari sa que hem creat durant la instal·lació.
@@ -80,9 +84,9 @@ SELECT * FROM INFORMATION_SCHEMA.TABLES;
 ```
 Aquesta comanda standard d'SQL recupera informació sobre totes les taules i vistes de la base de dades actual, incloent-hi els noms de les taules, els esquemes i el tipus d'objecte.
 
-## Creació de la base de dades i comandes bàsiques SQL
+### Creació de la base de dades i comandes bàsiques SQL
 
-### 1. Crear la Base de Dades
+**1. Crear la Base de Dades**
 ```sql
 -- Crear la base de dades
 CREATE DATABASE Geografia;
@@ -92,7 +96,7 @@ USE Geografia;
 GO
 ```
 
-### 2. Crear les Taules
+**2. Crear les Taules**
 ```sql
 -- Crear la taula Països
 CREATE TABLE Paisos (
@@ -113,7 +117,7 @@ CREATE TABLE Muntanyes (
 GO
 ```
 
-### 3. Afegir dades a les Taules
+**3. Afegir dades a les Taules**
 ```sql
 -- Afegir paisos
 INSERT INTO Paisos (Nom, Poblacio, Area) VALUES
@@ -146,7 +150,8 @@ Per veure ràpidament el contingut d'una taula podem usar "Select Top 1000 Rows"
 ![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/viewTable-geografia.png)
 ![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/showResults-geografia.png)
 
-**SQL Server Configuration Manager**
+## SQL Server Configuration Manager
+
 És una eina administrativa proporcionada per Microsoft SQL Server que serveix per gestionar i configurar els components del servidor SQL. Per exemple, ens permet gestionar els serveis SQL Server, iniciant-los, aturant-los, pausant-los o reiniciant-los.
 
 ![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/sscm.png)
