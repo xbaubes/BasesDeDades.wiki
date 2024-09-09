@@ -39,9 +39,11 @@ Obrim el PowerShell i introduïm les següents comandes.
 sqlcmd -?
 ```
 
-- Connexió a un servidor SQL específic. Sintaxi de la comanda: `sqlcmd -S NOM_DEL_SERVIDOR -U NOM_USUARI -P CONTRASENYA_USUARI`.
+- Connexió a un servidor SQL específic.
 
-Com que usem una instància en lloc de posar únicament el servidor indicarem la instància concreta: "servidor\nom de la instància". Per exemple:
+Sintaxi de la comanda: `sqlcmd -S NOM_DEL_SERVIDOR -U NOM_USUARI -P CONTRASENYA_USUARI`.
+
+Com que usem una instància, en lloc de posar únicament el servidor indicarem la instància concreta: "servidor\nom de la instància". Per exemple:
 ```bash
 sqlcmd -S localhost\SQLExpress -U sa -P 12345
 ```
