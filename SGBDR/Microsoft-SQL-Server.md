@@ -161,6 +161,21 @@ Per veure ràpidament el contingut d'una taula podem usar "Select Top 1000 Rows"
 
 ---
 
+**ACTIVITATS**
+
+1. **Configurar la seguretat i les opcions d'accés**
+
+Crea un nou usuari SQL Server de nom "userGeografia".
+
+Configura el nou usuari amb permisos de lectura i escriptura únicament per la base de dades Geografia.
+
+Identifica't amb el nou usuari creat i verifica'n els permisos:
+* Per demostrar que té permisos de lectura mostra les taules.
+* Per demostrar que té permisos d'escriptura fes una inserció a una de les taules de la base de dades Geografia.
+* Demostra que no pot accedir a la informació d'altres bases de dades.
+
+---
+
 **BIBLIOGRAFIA I WEBGRAFIA**
 
 "SQLSERVER TUTORIAL.NET", [sqlservertutorial.net](https://www.sqlservertutorial.net/)
