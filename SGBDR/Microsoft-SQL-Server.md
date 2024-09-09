@@ -163,6 +163,8 @@ Per veure ràpidament el contingut d'una taula podem usar "Select Top 1000 Rows"
 
 **ACTIVITATS**
 
+Per dur a terme les activitats hauràs d'investigar pel teu compte.
+
 **1. Configurar la seguretat i les opcions d'accés**
 
 Crea un nou usuari SQL Server de nom "userGeografia".
