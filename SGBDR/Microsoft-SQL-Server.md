@@ -1,92 +1,86 @@
 ![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/Microsoft-SQL-Server.png)
 
+Microsoft SQL Server és un sistema de gestió de bases de dades relacionals desenvolupat per Microsoft, dissenyat per emmagatzemar i gestionar dades de manera segura i eficient, utilitzant SQL per a consultes i anàlisi.
+
 ## Instal·lació i configuració
 
 Podem descarregar-lo des de la pàgina oficial:
 https://www.microsoft.com/en-us/sql-server/sql-server-downloads
 
-Diferents versions gratuïtes
-Developer: Inclou totes les funcionalitats de la versió completa (Enterprise) per a ser usat exclusivament per desenvolupament, no és legal usar-la a producció.
-Express: Funcionalitats limitades en l'ús del processador, la RAM i la mida de la base de dades. Suficient per petits projectes i aplicacions.
+Disposa de les següents versions gratuïtes:
 
+* **Developer**: Inclou totes les funcionalitats de la versió completa (Enterprise) per a ser usat exclusivament per desenvolupament, no és legal usar-la a producció.
+* **Express**: Funcionalitats limitades en l'ús del processador, la RAM i la mida de la base de dades. Suficient per petits projectes i aplicacions.
 
+Des de l'instal·lador **SQL Server Installation Center** instal·larem un nou SQL Server. Farem una instal·lació "Custom" de la versió Express.
 
-Farem una instal·lació "Custom".
+![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/ssic.png)
 
-instal·lador "SQL Server Installation Center"
-Algunes característiques de les que us en recomano la configuració:
+Algunes característiques de les quals us en recomano la configuració:
 - Acceptem les actualitzacions de "Microsoft Update".
-- A "Install Rules" ens indica que per poder-se connectar externament al nostre SQL Server hauríem d'obrir ports, al utilitzar-lo com a entorn de desenvolupament no serà necessari obrir-los.
-- "Instance Configuration": Indiquem el nom de la instància de SQL Server que estem instal·lant. Una instància de SQL Server és una instal·lació independent del motor de bases de dades, que permet executar múltiples servidors SQL en un mateix equip amb configuracions i bases de dades separades.
-- "Database Engine Configuration": A la pestanya "Server Configuration" seleccionem "Mixed Mode", això ens premetrà crear usuaris a la base de dades. També crearà l'usuari System Administrator (sa).
+- A "Install Rules" ens indica que per poder-se connectar externament al nostre SQL Server hauríem d'obrir ports, a l'utilitzar-lo com a entorn de desenvolupament no serà necessari obrir-los.
+- "Instance Configuration": Assignem un nom a la instància de SQL Server que estem instal·lant. Una instància de SQL Server és una instal·lació independent del motor de bases de dades, que permet executar múltiples servidors SQL en un mateix equip amb configuracions i bases de dades separades.
+- "Database Engine Configuration": A la pestanya "Server Configuration" seleccionem "Mixed Mode", això ens permetrà crear usuaris a la base de dades. També crearà l'usuari System Administrator (sa).
 
 <!--
 password:
 xavier
 -->
 
-![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/ssic.png)
-
-
-
-
-
+Al finalitzar la instal·lació en provarem el funcionament des de la terminal amb **sqlcmd**.
 sqlcmd és una eina de línia de comandes de SQL Server que permet executar instruccions i scripts SQL directament des del terminal o la consola.
 
+Obrim el PowerShell i introduïm les següents comandes.
 
-
-Instal·lem SQL Server des de l'
-Instal·lar "SQL Server Management Studio".
-amb interfície gràfica
-
-Cal desactivar la verificació SSL per la connexió a SQL Server ja que no tenim certificat:
-
-![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/SSLverification.png)
-
-SQL Server Configuration Manager
-És una eina administrativa proporcionada per Microsoft SQL Server que serveix per gestionar i configurar els components del servidor SQL. Per exemple, ens permet gestionar els serveis SQL Server, iniciant-los, aturant-los, pausant-los o reiniciant-los.
-
-![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/sscm.png)
-
-
-![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/createDB.png)
-![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/useSQLtables.png)
-
-clicka  "Refresh" i veuràs les taules creades
-també pots revisar-les amb sql:
-SELECT * FROM INFORMATION_SCHEMA.TABLES;
-
-proporciona un llistat exhaustiu de totes les taules i vistes presents a la base de dades actual. Aquesta instrucció recupera informació com el nom de la base de dades (TABLE_CATALOG), l'esquema al qual pertany cada taula o vista (TABLE_SCHEMA), el nom de l'objecte (TABLE_NAME), i el tipus d'objecte (TABLE_TYPE), indicant si és una taula (BASE TABLE) o una vista (VIEW). Així, aquesta consulta és útil per obtenir una visió general de l'estructura de la base de dades, facilitant la comprensió de quins objectes estan disponibles i la seva organització.
-És una comanda standard SQL.
-
-sqlcmd:
+- Mostra l'ajuda i les opcions disponibles per sqlcmd:
 ```bash
 sqlcmd -?
-mostra l'ajuda i les opcions disponibles per a la línia de comandes sqlcmd
+```
 
-Comprova la versió SQL Server del servidor:
-sqlcmd -S NOM_DEL_SERVIDOR\INSTÀNCIA -U NOM_USUARI -P CONTRASENYA
-per exemple:
-sqlcmd -S localhost\SQLExpress -U sa -P 12345 -Q "SELECT @@VERSION"
+- Connexió a un servidor SQL específic. Sintaxi de la comanda: `sqlcmd -S NOM_DEL_SERVIDOR -U NOM_USUARI -P CONTRASENYA_USUARI`.
 
-com que usem una instància fem: servidor\nom de la instància
-
-usem comandes SQL:
+Com que usem una instància en lloc de posar únicament el servidor indicarem la instància concreta: "servidor\nom de la instància". Per exemple:
+```bash
 sqlcmd -S localhost\SQLExpress -U sa -P 12345
+```
 
+- Comprova la versió SQL Server del servidor:
+```bash
+SELECT @@VERSION;
+GO
+```
+
+GO és una instrucció específica de SQL Server que indica el final d'un lot de comandes SQL. Permet l'execució d'aquestes comandes com a grup, facilitant així la gestió de transaccions i el processament de les ordres SQL.
+
+Creem una base de dades i mostrem totes les que existeixen per validar-ne la creació:
+```bash
 CREATE DATABASE DBdesdeCMD;
 GO
 SELECT name FROM sys.databases;
 GO
 ```
 
-Hem d'indicar el 
-Podem identificar-nos usant "Windows Authenticaction" usant el nostre usauri del sistema operatiu o "SQL Server Authentication" amb l'uasuari sa que hem creat durant la instal·lació.
+Per poder treballar amb interfície gràfica, des de l'instal·lador d'SQL Server, instal·lem **SQL Server Management Studio**.
 
+Finalitzada la instal·lació l'obrim i ens identifiquem. Podem identificar-nos usant "Windows Authenticaction" usant el nostre usuari del sistema operatiu o "SQL Server Authentication" amb l'usuari sa que hem creat durant la instal·lació.
+
+Cal desactivar la verificació SSL per la connexió a SQL Server, ja que no tenim certificat:
+
+![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/SSLverification.png)
+
+Així podem crear de forma gràfica una base de dades, i un cop creada podem usar-hi instruccions SQL per exemple per crear-ne les taules:
+
+![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/createDB.png)
+![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/useSQLtables.png)
+
+Després d'un canvi clicka  "Refresh" i veuràs les bases de dades i taules creades.
+També pots revisar-les amb SQL:
+```sql
+SELECT * FROM INFORMATION_SCHEMA.TABLES;
+```
+Aquesta comanda standard d'SQL recupera informació sobre totes les taules i vistes de la base de dades actual, incloent-hi els noms de les taules, els esquemes i el tipus d'objecte.
 
 ## Creació de la base de dades i comandes bàsiques SQL
-
-Per aquestes comandes d'exemple utilitzarem GO. GO és una instrucció específica de SQL Server que indica el final d'un lot de comandes SQL. Permet l'execució d'aquestes comandes com a grup, facilitant així la gestió de transaccions i el processament de les ordres SQL.
 
 ### 1. Crear la Base de Dades
 ```sql
@@ -143,14 +137,19 @@ INSERT INTO Muntanyes (Nom, Altura, ID_Pais) VALUES
 GO
 ```
 
-Si des del menú de l'esquerre expandim el contingut de la base de dades Geografia podrem accedir a l'eina per la generació de diagrames: "Database Diagrams"
+Si des del menú de l'esquerre expandim el contingut de la base de dades Geografia podrem accedir a l'eina per la generació de diagrames: "Database Diagrams":
 
 ![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/diagram-geografia.png)
 
-Per veure ràpidament el contingut d'una taula podem usar "Select Top 1000 Rows" fent click dret sobre la taula. Aquest ordre genera una consulta SQL per mostrar les primeres 1000 files d'una taula"
+Per veure ràpidament el contingut d'una taula podem usar "Select Top 1000 Rows" fent click dret sobre la taula. Aquest ordre genera una consulta SQL per mostrar les primeres 1000 files d'una taula":
 
 ![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/viewTable-geografia.png)
 ![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/showResults-geografia.png)
+
+**SQL Server Configuration Manager**
+És una eina administrativa proporcionada per Microsoft SQL Server que serveix per gestionar i configurar els components del servidor SQL. Per exemple, ens permet gestionar els serveis SQL Server, iniciant-los, aturant-los, pausant-los o reiniciant-los.
+
+![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/sscm.png)
 
 ---
 
