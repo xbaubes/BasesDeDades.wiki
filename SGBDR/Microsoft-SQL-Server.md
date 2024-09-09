@@ -72,7 +72,7 @@ Cal desactivar la verificació SSL per la connexió a SQL Server, ja que no teni
 
 ![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/SSLverification.png)
 
-Així podem crear de forma gràfica una base de dades, i un cop creada podem usar-hi instruccions SQL per exemple per crear-ne les taules:
+Així podem crear de forma gràfica una base de dades, i un cop creada podem crear-ne les taules gràficament o podem usar instruccions SQL:
 
 ![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/createDB.png)
 ![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/useSQLtables.png)
