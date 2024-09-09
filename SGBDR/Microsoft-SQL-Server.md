@@ -142,6 +142,7 @@ INSERT INTO Muntanyes (Nom, Altura, ID_Pais) VALUES
 ('Mont Fuji', 3776, 6);
 GO
 ```
+### Visualització de les dades
 
 Si des del menú de l'esquerre expandim el contingut de la base de dades Geografia podrem accedir a l'eina per la generació de diagrames: "Database Diagrams":
 
