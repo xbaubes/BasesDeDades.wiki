@@ -86,21 +86,21 @@ Usa SQL per omplir les taules amb dades i redacta consultes SQL per efectuar les
 * Mostrar els usuaris que han demanat en préstec més de 5 llibres. Agrupa per usuari amb `GROUP BY` i filtra'n els resultats amb `HAVING`.
 * Actualitzar la data de devolució d'un préstec específic (ID=1) amb data d'avui. Pots usar `CURRENT_DATE`.
 
-5. **Cadena de botigues:** Dissenya una base de dades per a una cadena de botigues que opera en diverses ubicacions. Aquesta base de dades ha de gestionar tant els proveïdors com els productes que ofereixen, així com les vendes i l'inventari a cada botiga.
+5. **Trens:** Dissenya i implementa una base de dades per a un sistema de gestió de trens.
 
 La base de dades ha de ser capaç de gestionar:
-* Proveïdors: emmagatzema informació com el nom del proveïdor, dades de contacte, tipus de productes oferts, condicions de pagament i historial de comandes.
-* Productes: inclou detalls com el nom del producte, descripció, categoria, preu, i el proveïdor associat. També ha de gestionar informació sobre l'inventari actual a cada botiga.
-* Botigues: emmagatzema informació sobre les diferents ubicacions de la cadena, incloent-hi l'adreça, el gerent, i l'inventari disponible.
-* Comandes: gestiona les comandes realitzades a cada botiga, incloent-hi informació sobre el producte comprat, la quantitat, el preu total, i la data de la comanda.
-* Vendes: registra les transaccions de vendes, incloent-hi el producte venut, la botiga, la data de venda, el preu de venda, i el client (si s'aplica).
+* Trens: Inclou informació sobre els trens com el número de tren, la capacitat i el tipus de tren.
+* Estacions: Inclou informació sobre les estacions com el nom, l'adreça i el codi postal.
+* Horaris: Inclou informació sobre els horaris dels trens, incloent-hi la data i hora d'arribada i sortida a cada estació.
+* Bitllets: Inclou informació sobre els bitllets comprats, com el número de bitllet, el viatger, i les dates i hores de viatge.
+* Viatgers: Inclou informació sobre els viatgers com el nom, el telèfon i l'email.
 
 Implementa les següents consultes:
-* Mostra l'estoc de productes en cada botiga, les vendes totals per període, i el rendiment dels proveïdors.
-* Identifica productes amb baixa rotació, i gestiona les comandes de reposició automàtiques basades en nivells mínims d'inventari.
-* Analitza les tendències de venda per botiga i per producte, ajudant a la presa de decisions estratègiques.
+* Mostra tots els horaris d'un tren específic amb els noms de les estacions d'origen i destí.
+* Mostra tots els bitllets comprats per un viatger específic, incloent-hi les dates i hores de viatge.
+* Mostra el nombre de bitllets venuts per cada tren.
 
-Dissenya el model ER i el model relacional. Crea i omple les taules amb SQL i fes les consultes SQL requerides.
+A partir dels requisits descrits. Dissenya el model ER i el model relacional. Crea i omple les taules amb SQL i fes les consultes SQL requerides.
 
 <!--
 Optimització i Indexos:
