@@ -33,13 +33,13 @@ USE Pizzeria;
 -- Creació de la taula Pizza
 CREATE TABLE Pizza (
     ID_pizza INT AUTO_INCREMENT PRIMARY KEY,
-    Nom VARCHAR(100) NOT NULL
+    Nom VARCHAR(100) NOT NULL UNIQUE
 );
 
 -- Creació de la taula Ingredient
 CREATE TABLE Ingredient (
     ID_ingredient INT AUTO_INCREMENT PRIMARY KEY,
-    Nom VARCHAR(100) NOT NULL
+    Nom VARCHAR(100) NOT NULL UNIQUE
 );
 
 -- Creació de la taula Composicio amb clau primària composta
