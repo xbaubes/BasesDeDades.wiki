@@ -80,11 +80,27 @@ Crea les instruccions SQL necessàries per a la creació de les següents taules
 * Préstecs: Els préstecs relacionen els usuaris amb els llibres que demanen en préstec, amb data de préstec i de devolució.
 * Personal: El personal de la biblioteca té un nom, una funció (ex. bibliotecari, auxiliar) i un identificador únic.
 
-Redacta consultes SQL per efectuar les següents operacions:
+Usa SQL per omplir les taules amb dades i redacta consultes SQL per efectuar les següents operacions:
 * Recuperar tots els llibres de la biblioteca.
 * Trobar els llibres que un usuari específic (ID=1) s'ha endut com a préstec.
 * Mostrar els usuaris que han demanat en préstec més de 5 llibres. Agrupa per usuari amb `GROUP BY` i filtra'n els resultats amb `HAVING`.
 * Actualitzar la data de devolució d'un préstec específic (ID=1) amb data d'avui. Pots usar `CURRENT_DATE`.
+
+5. **Cadena de botigues:** Dissenya una base de dades per a una cadena de botigues que opera en diverses ubicacions. Aquesta base de dades ha de gestionar tant els proveïdors com els productes que ofereixen, així com les vendes i l'inventari a cada botiga.
+
+La base de dades ha de ser capaç de gestionar:
+* Proveïdors: emmagatzema informació com el nom del proveïdor, dades de contacte, tipus de productes oferts, condicions de pagament i historial de comandes.
+* Productes: inclou detalls com el nom del producte, descripció, categoria, preu, i el proveïdor associat. També ha de gestionar informació sobre l'inventari actual a cada botiga.
+* Botigues: emmagatzema informació sobre les diferents ubicacions de la cadena, incloent-hi l'adreça, el gerent, i l'inventari disponible.
+* Comandes: gestiona les comandes realitzades a cada botiga, incloent-hi informació sobre el producte comprat, la quantitat, el preu total, i la data de la comanda.
+* Vendes: registra les transaccions de vendes, incloent-hi el producte venut, la botiga, la data de venda, el preu de venda, i el client (si s'aplica).
+
+Implementa les següents consultes:
+* Mostra l'estoc de productes en cada botiga, les vendes totals per període, i el rendiment dels proveïdors.
+* Identifica productes amb baixa rotació, i gestiona les comandes de reposició automàtiques basades en nivells mínims d'inventari.
+* Analitza les tendències de venda per botiga i per producte, ajudant a la presa de decisions estratègiques.
+
+Dissenya el model ER i el model relacional. Crea i omple les taules amb SQL i fes les consultes SQL requerides.
 
 <!--
 Optimització i Indexos:
