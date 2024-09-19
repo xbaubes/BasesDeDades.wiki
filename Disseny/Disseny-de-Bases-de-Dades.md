@@ -84,7 +84,7 @@ Usa SQL per omplir les taules amb dades i redacta consultes SQL per efectuar les
 * Recuperar tots els llibres de la biblioteca.
 * Trobar els llibres que un usuari específic (ID=1) s'ha endut com a préstec.
 * Mostrar els usuaris que han demanat en préstec més de 5 llibres. Agrupa per usuari amb `GROUP BY` i filtra'n els resultats amb `HAVING`.
-* Actualitzar la data de devolució d'un préstec específic (ID=1) amb data d'avui. Pots usar `CURRENT_DATE`.
+* Actualitzar la data de devolució d'un préstec específic (ID=1) amb data d'avui. Pots usar `CURRENT_DATE` (MySQL), `CURRENT_TIMESTAMP` (SQL Server) o similars.
 
 5. **Trens:** Dissenya i implementa una base de dades per a un sistema de gestió de trens.
 
