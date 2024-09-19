@@ -54,7 +54,7 @@ SELECT @@VERSION;
 GO
 ```
 
-GO és una instrucció específica de SQL Server que indica el final d'un lot de comandes SQL. Permet l'execució d'aquestes comandes com a grup, facilitant així la gestió de transaccions i el processament de les ordres SQL.
+GO és una instrucció específica de SQL Server que indica el final d'un lot de comandes SQL. Permet l'execució d'aquestes comandes com a grup, facilitant així la gestió de transaccions i el processament de les ordres SQL. Un cop es llegeix la instrucció GO totes les comandes prèvies queden executades, si es produeix un error en comandes posteriors les comandes ja executades no es reverteixen.
 
 Creem una base de dades i mostrem totes les que existeixen per validar-ne la creació:
 ```bash
