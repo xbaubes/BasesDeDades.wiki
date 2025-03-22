@@ -2,11 +2,11 @@
 
 - **[Sistemes de Gestió de Bases de Dades](Sistemes-de-Gestió-de-Bases-de-Dades)**
 
-  - [Relacionals](Sistemes-de-Gestió-de-Bases-de-Dades-Relacionals)
+  - [Relacionals](Bases-de-Dades-Relacionals)
 
     - [Microsoft SQL Server](Microsoft-SQL-Server)
 
-  - [NoSQL](Sistemes-de-Gestió-de-Bases-de-Dades-NoSQL)
+  - [NoSQL](Bases-de-Dades-NoSQL)
 
 - **[Disseny de Bases de Dades](Disseny-de-Bases-de-Dades)**
 
