@@ -1,10 +1,18 @@
 # 📚 Introducció a les Bases de Dades
 
-Benvingut a la wiki de **Bases de Dades**! Aquest espai està dedicat a comprendre els conceptes fonamentals, les tecnologies i les pràctiques habituals relacionades amb el món de les bases de dades.
+Benvingut a aquesta wiki de ***Bases de Dades***! Aquest espai està dedicat a comprendre els conceptes fonamentals, les tecnologies i les pràctiques habituals relacionades amb el món de les bases de dades.
 
 ## 🧠 Què és una base de dades?
 
-Una **base de dades** és un conjunt organitzat d'informació o dades estructurades, que normalment s'emmagatzema i s'accedeix electrònicament des d’un sistema informàtic. Permet **emmagatzemar, consultar, actualitzar i eliminar** informació de manera eficient.
+Una ***base de dades*** és un conjunt organitzat d'informació o dades estructurades, que normalment s'emmagatzema i s'accedeix electrònicament des d'un sistema informàtic. Permet ***emmagatzemar, consultar, actualitzar i eliminar*** informació de manera eficient.
+
+### Les bases de dades permeten:
+
+- Guardar grans volums d'informació de forma estructurada  
+- Consultar dades ràpidament  
+- Modificar, eliminar o afegir informació de manera controlada  
+- Compartir dades entre diferents usuaris o aplicacions  
+- Garantir la seguretat, integritat i coherència de la informació 
 
 ### Exemples de dades que pot contenir una base de dades:
 - Informació d'usuaris d'una aplicació
@@ -12,12 +20,21 @@ Una **base de dades** és un conjunt organitzat d'informació o dades estructura
 - Inventaris d'un magatzem
 - Notes d’estudiants en un sistema educatiu
 
+## 📄 Components bàsics
+
+Una base de dades sol estar formada per:
+
+- **Taules**: estructures on es guarden les dades en files i columnes  
+- **Registres**: cada fila d'una taula, amb la informació d'un element concret  
+- **Camps**: cada columna d'una taula, amb una característica específica  
+- **Claus primàries i foranes**: per identificar de manera única i relacionar dades entre taules
+
 ## 🧱 Tipus de bases de dades
 
-Hi ha diversos tipus de bases de dades segons com s’organitza la informació:
+Hi ha diversos tipus de bases de dades segons com s'organitza la informació:
 
-- **Relacionals** (ex: MySQL, PostgreSQL, SQL Server)
-- **No relacionals / NoSQL** (ex: MongoDB, Redis, Cassandra)
+- **[Relacionals](Sistemes-de-Gestió-de-Bases-de-Dades-Relacionals)** (ex: MySQL, PostgreSQL, [SQL Server](Microsoft-SQL-Server))
+- **[No relacionals / NoSQL](Sistemes-de-Gestió-de-Bases-de-Dades-NoSQL)** (ex: MongoDB, Redis, Cassandra)
 - **Jeràrquiques i en xarxa** (models antics, però útils en contextos específics)
 - **Orientades a objectes**
 - **En memòria o temps real**
@@ -26,26 +43,18 @@ Hi ha diversos tipus de bases de dades segons com s’organitza la informació:
 
 Algunes de les tecnologies que es tractaran en aquesta wiki inclouen:
 
-- **SGBD** (Sistema de Gestió de Bases de Dades): Programari que permet crear, gestionar i interactuar amb bases de dades.
-- **SQL**: Llenguatge de consulta estructurat per treballar amb bases de dades relacionals.
+- **[SGBD](Sistemes-de-Gestió-de-Bases-de-Dades)** (Sistema de Gestió de Bases de Dades): Programari que permet crear, gestionar i interactuar amb bases de dades.
+- **[SQL](Sentències-SQL)**: Llenguatge de consulta estructurat per treballar amb bases de dades relacionals.
 - **ORM**: Mecanismes com Entity Framework, Hibernate o Sequelize que faciliten la connexió entre aplicacions i bases de dades.
 
-## 🎯 Objectius d’aquesta wiki
+## 🎯 Objectius d'aquesta wiki
 
 - Donar una visió clara i progressiva dels conceptes bàsics i avançats
 - Proporcionar exemples pràctics i codi real
 - Servir de referència per a estudiants, docents i desenvolupadors
 
-## 🔗 Navega per la wiki
+## 🔗 Primers passos
 
-- [Modelatge de dades](modelatge.md)
-- [Introducció al SQL](sql.md)
-- [Sistemes de gestió](sgbd.md)
-- [Bases de dades NoSQL](nosql.md)
-- [Connexió amb aplicacions](connexio-apps.md)
-
----
-
-💡 *Consell:* Si és la primera vegada que es treballa amb bases de dades, es recomana començar pel [modelatge de dades](modelatge.md).
+- **[Modelatge i Disseny de Bases de Dades](Disseny-de-Bases-de-Dades)**
 
 ---
