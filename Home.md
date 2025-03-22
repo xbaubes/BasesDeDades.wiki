@@ -6,7 +6,7 @@ Benvingut a aquesta wiki de ***Bases de Dades***! Aquest espai està dedicat a c
 
 Una ***base de dades*** és un conjunt organitzat d'informació o dades estructurades, que normalment s'emmagatzema i s'accedeix electrònicament des d'un sistema informàtic. Permet ***emmagatzemar, consultar, actualitzar i eliminar*** informació de manera eficient.
 
-### Les bases de dades permeten:
+### Les bases de dades permeten
 
 - Guardar grans volums d'informació de forma estructurada  
 - Consultar dades ràpidament  
@@ -14,7 +14,7 @@ Una ***base de dades*** és un conjunt organitzat d'informació o dades estructu
 - Compartir dades entre diferents usuaris o aplicacions  
 - Garantir la seguretat, integritat i coherència de la informació 
 
-### Exemples de dades que pot contenir una base de dades:
+### Exemples de dades que pot contenir una base de dades
 - Informació d'usuaris d'una aplicació
 - Comandes d'una botiga en línia
 - Inventaris d'un magatzem
