@@ -24,20 +24,20 @@ Una ***base de dades*** és un conjunt organitzat d'informació o dades estructu
 
 Una base de dades sol estar formada per:
 
-- **Taules**: estructures on es guarden les dades en files i columnes  
-- **Registres**: cada fila d'una taula, amb la informació d'un element concret  
-- **Camps**: cada columna d'una taula, amb una característica específica  
-- **Claus primàries i foranes**: per identificar de manera única i relacionar dades entre taules
+- **Taules**: Estructures on es guarden les dades en files i columnes  
+- **Registres**: Cada fila d'una taula, amb la informació d'un element concret  
+- **Camps**: Cada columna d'una taula, amb una característica específica  
+- **Claus primàries i foranes**: Per identificar de manera única i relacionar dades entre taules
 
 ## 🗄️ Tipus de bases de dades
 
 Hi ha diversos tipus de bases de dades segons com s'organitza la informació:
 
-- **[Relacionals](Sistemes-de-Gestió-de-Bases-de-Dades-Relacionals)** (ex: MySQL, PostgreSQL, [SQL Server](Microsoft-SQL-Server))
-- **[No relacionals / NoSQL](Sistemes-de-Gestió-de-Bases-de-Dades-NoSQL)** (ex: MongoDB, Redis, Cassandra)
-- **Jeràrquiques i en xarxa** (models antics, però útils en contextos específics)
-- **Orientades a objectes**
-- **En memòria o temps real**
+- **[Relacionals](Sistemes-de-Gestió-de-Bases-de-Dades-Relacionals)**: Organitzen la informació en taules amb files i columnes, fent servir SQL per gestionar relacions (ex: MySQL, PostgreSQL, [SQL Server](Microsoft-SQL-Server)).
+- **[No relacionals / NoSQL](Sistemes-de-Gestió-de-Bases-de-Dades-NoSQL)**: Guarden la informació en formats flexibles, com documents o claus-valor, i permeten escalar fàcilment (ex: MongoDB, Redis, Cassandra).
+- **Jeràrquiques i en xarxa**.
+- **Orientades a objectes**.
+- **En memòria o temps real**.
 
 ## 🛠️ Tecnologies habituals
 
