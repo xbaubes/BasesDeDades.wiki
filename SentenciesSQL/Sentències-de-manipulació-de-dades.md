@@ -82,3 +82,5 @@ WHERE condició;`
 DELETE FROM Pizza
 WHERE ID_pizza = 1; -- No el podràs esborrar si té un registre a la taula 'Composicio'
 ```
+
+---
