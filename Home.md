@@ -43,7 +43,7 @@ Hi ha diversos tipus de bases de dades segons com s'organitza la informació:
 
 Algunes de les tecnologies que es tractaran en aquesta wiki inclouen:
 
-- **[SGBD](Sistemes-de-Gestió-de-Bases-de-Dades)** (Sistema de Gestió de Bases de Dades): Programari que permet crear, gestionar i interactuar amb bases de dades.
+- **[SGBD](Sistemes-de-Gestió-de-Bases-de-Dades)**: Programari que permet crear, gestionar i interactuar amb bases de dades.
 - **[SQL](Sentències-SQL)**: Llenguatge de consulta estructurat per treballar amb bases de dades relacionals.
 - **ORM**: Mecanismes com Entity Framework, Hibernate o Sequelize que faciliten la connexió entre aplicacions i bases de dades.
 
