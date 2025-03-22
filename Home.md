@@ -20,7 +20,7 @@ Una ***base de dades*** és un conjunt organitzat d'informació o dades estructu
 - Inventaris d'un magatzem
 - Notes d’estudiants en un sistema educatiu
 
-## 📄 Components bàsics
+## 🧱 Components bàsics
 
 Una base de dades sol estar formada per:
 
@@ -29,7 +29,7 @@ Una base de dades sol estar formada per:
 - **Camps**: cada columna d'una taula, amb una característica específica  
 - **Claus primàries i foranes**: per identificar de manera única i relacionar dades entre taules
 
-## 🧱 Tipus de bases de dades
+## 🗄️ Tipus de bases de dades
 
 Hi ha diversos tipus de bases de dades segons com s'organitza la informació:
 
