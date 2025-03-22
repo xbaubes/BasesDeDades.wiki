@@ -8,36 +8,33 @@ Una ***base de dades*** és un conjunt organitzat d'informació o dades estructu
 
 ### Les bases de dades permeten
 
-- Guardar grans volums d'informació de forma estructurada  
-- Consultar dades ràpidament  
-- Modificar, eliminar o afegir informació de manera controlada  
-- Compartir dades entre diferents usuaris o aplicacions  
-- Garantir la seguretat, integritat i coherència de la informació 
+- Guardar grans volums d'informació de forma estructurada.
+- Consultar dades ràpidament.
+- Modificar, eliminar o afegir informació de manera controlada.
+- Compartir dades entre diferents usuaris o aplicacions.
+- Garantir la seguretat, integritat i coherència de la informació.
 
 ### Exemples de dades que pot contenir una base de dades
-- Informació d'usuaris d'una aplicació
-- Comandes d'una botiga en línia
-- Inventaris d'un magatzem
-- Notes d’estudiants en un sistema educatiu
+- Informació d'usuaris d'una aplicació.
+- Comandes d'una botiga en línia.
+- Inventaris d'un magatzem.
+- Notes d’estudiants en un sistema educatiu.
 
-## 🧱 Components bàsics
+## 🗄️ Models de bases de dades
 
-Una base de dades sol estar formada per:
-
-- **Taules**: Estructures on es guarden les dades en files i columnes  
-- **Registres**: Cada fila d'una taula, amb la informació d'un element concret  
-- **Camps**: Cada columna d'una taula, amb una característica específica  
-- **Claus primàries i foranes**: Per identificar de manera única i relacionar dades entre taules
-
-## 🗄️ Tipus de bases de dades
-
-Hi ha diversos tipus de bases de dades segons com s'organitza la informació:
+Hi ha diversos tipus de bases de dades segons com s'organitza la informació, però es poden classificar en dos grans categories:
 
 - **[Relacionals](Sistemes-de-Gestió-de-Bases-de-Dades-Relacionals)**: Organitzen la informació en taules amb files i columnes, fent servir SQL per gestionar relacions (ex: MySQL, PostgreSQL, [SQL Server](Microsoft-SQL-Server)).
 - **[No relacionals / NoSQL](Sistemes-de-Gestió-de-Bases-de-Dades-NoSQL)**: Guarden la informació en formats flexibles, com documents o claus-valor, i permeten escalar fàcilment (ex: MongoDB, Redis, Cassandra).
-- **Jeràrquiques i en xarxa**.
-- **Orientades a objectes**.
-- **En memòria o temps real**.
+
+## 🧱 Estructura i components bàsics
+
+Una base de dades relacional està formada per:
+
+- **Taules**: Estructures on es guarden les dades en files i columnes.
+- **Registres**: Cada fila d'una taula, amb la informació d'un element concret.
+- **Camps o atributs**: Cada columna d'una taula, amb una característica específica.
+- **Claus primàries i foranes**: Per identificar de manera única i relacionar dades entre taules.
 
 ## 🛠️ Tecnologies habituals
 
@@ -49,12 +46,12 @@ Algunes de les tecnologies que es tractaran en aquesta wiki inclouen:
 
 ## 🎯 Objectius d'aquesta wiki
 
-- Donar una visió clara i progressiva dels conceptes bàsics i avançats
-- Proporcionar exemples pràctics i codi real
-- Servir de referència per a estudiants, docents i desenvolupadors
+- Donar una visió clara dels conceptes bàsics i aprofundir en els conceptes avançats.
+- Proporcionar exemples pràctics i codi real.
+- Servir de referència per a estudiants, docents i desenvolupadors.
 
 ## 🔗 Primers passos
 
-- **[Modelatge i Disseny de Bases de Dades](Disseny-de-Bases-de-Dades)**
+- **[Modelatge i Disseny de Bases de Dades](Disseny-de-Bases-de-Dades)**.
 
 ---
