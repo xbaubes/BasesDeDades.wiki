@@ -19,3 +19,5 @@
   - [Control de dades](Sentències-de-control-de-dades)
 
   - [Control de transaccions](Sentències-de-control-de-transaccions)
+
+- **[Connexió amb aplicacions](https://docs.google.com/document/d/1pmOFSM0yrI08nYcjvvRme80_DormJLtqI_0SFT501Sw/edit?usp=sharing)**
