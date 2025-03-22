@@ -1,4 +1,4 @@
-- **[Inici](home)**
+- **[Introducció](home)**
 
 - **[Sistemes de Gestió de Bases de Dades](Sistemes-de-Gestió-de-Bases-de-Dades)**
 
