@@ -82,3 +82,5 @@ Sintaxi: `TRUNCATE TABLE nom_de_la_taula;`
 -- Eliminar totes les files de la taula 'Composicio'
 TRUNCATE TABLE Composicio;
 ```
+
+---
