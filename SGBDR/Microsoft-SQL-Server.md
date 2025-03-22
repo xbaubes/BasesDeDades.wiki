@@ -159,6 +159,12 @@ Per veure ràpidament el contingut d'una taula podem usar "Select Top 1000 Rows"
 
 ![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/sscm.png)
 
+## Connexió amb aplicacions
+
+Integrant una base de dades a una aplicació podem establir una connexió, enviar consultes SQL i gestionar les respostes.
+
+[Com connectar una base de dades SQL a una aplicació](https://docs.google.com/document/d/1pmOFSM0yrI08nYcjvvRme80_DormJLtqI_0SFT501Sw/edit?usp=sharing).
+
 ---
 
 **ACTIVITATS**
