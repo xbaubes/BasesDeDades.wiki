@@ -24,8 +24,8 @@ Una ***base de dades*** és un conjunt organitzat d'informació o dades estructu
 
 Hi ha diversos tipus de bases de dades segons com s'organitza la informació, però es poden classificar en dos grans categories:
 
-- **[Relacionals](Sistemes-de-Gestió-de-Bases-de-Dades-Relacionals)**: Organitzen la informació en taules amb files i columnes, fent servir SQL per gestionar relacions (ex: MySQL, PostgreSQL, [SQL Server](Microsoft-SQL-Server)).
-- **[No relacionals / NoSQL](Sistemes-de-Gestió-de-Bases-de-Dades-NoSQL)**: Guarden la informació en formats flexibles, com documents o claus-valor, i permeten escalar fàcilment (ex: MongoDB, Redis, Cassandra).
+- **[Relacionals](Bases-de-Dades-Relacionals)**: Organitzen la informació en taules amb files i columnes, fent servir SQL per gestionar relacions (ex: MySQL, PostgreSQL, [SQL Server](Microsoft-SQL-Server)).
+- **[No relacionals / NoSQL](Bases-de-Dades-NoSQL)**: Guarden la informació en formats flexibles, com documents o claus-valor, i permeten escalar fàcilment (ex: MongoDB, Redis, Cassandra).
 
 ## 🧱 Estructura i components bàsics
 
