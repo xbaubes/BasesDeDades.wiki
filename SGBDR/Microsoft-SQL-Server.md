@@ -142,6 +142,9 @@ INSERT INTO Muntanyes (Nom, Altura, ID_Pais) VALUES
 ('Mont Fuji', 3776, 6);
 GO
 ```
+En lloc de fer servir identificadors numèrics autoincrementals, podem utilitzar UUIDs (Identificadors Únics Universals) per tal de millorar la seguretat, evitar col·lisions entre registres en entorns distribuïts i reduir la dependència de la base de dades a l'hora de generar identificadors únics.
+[Exemple amb UUID](https://docs.google.com/document/d/1ChHDQryAwZpQgkQqnsM2G55Owa7XqcT4q0zQrsuxZhM/edit?usp=sharing).
+
 ### Visualització de les dades
 
 Si des del menú de l'esquerre expandim el contingut de la base de dades Geografia podrem accedir a l'eina per la generació de diagrames: "Database Diagrams":
