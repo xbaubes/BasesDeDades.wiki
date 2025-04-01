@@ -44,6 +44,37 @@ Algunes de les tecnologies que es tractaran en aquesta wiki inclouen:
 - **[SQL](Sentències-SQL)**: Llenguatge de consulta estructurat per treballar amb bases de dades relacionals.
 - **ORM**: Mecanismes com Entity Framework, Hibernate o Sequelize que faciliten la connexió entre aplicacions i bases de dades.
 
+## 💾 Visualització offline de la wiki
+
+Pots visualitzar la wiki del projecte **offline** seguint aquests passos:
+
+- Clonar el repositori
+
+```bash
+git clone https://github.com/xbaubes/BasesDeDades.wiki.git
+```
+
+- Requisits previs
+
+Cal tenir **Node.js** instal·lat al sistema.
+
+- Instal·lació i execució
+
+Un cop dins del directori del projecte, executa:
+```bash
+npm install
+npm run serve
+```
+Això instal·larà totes les dependències i iniciarà el servidor de desenvolupament.
+
+- Accés a la wiki
+
+Obre el navegador i ves a la següent URL:
+```
+http://localhost:3000
+```
+I ja podràs consultar la wiki des del repositori local.
+
 ## 🎯 Objectius d'aquesta wiki
 
 - Donar una visió clara dels conceptes bàsics i aprofundir en els conceptes avançats.
