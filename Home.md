@@ -48,17 +48,17 @@ Algunes de les tecnologies que es tractaran en aquesta wiki inclouen:
 
 Pots visualitzar la wiki del projecte **offline** seguint aquests passos:
 
-- Clonar el repositori
+**1. Clonar el repositori**
 
 ```bash
 git clone https://github.com/xbaubes/BasesDeDades.wiki.git
 ```
 
-- Requisits previs
+**2. Requisits previs**
 
 Cal tenir **Node.js** instal·lat al sistema.
 
-- Instal·lació i execució
+**3. Instal·lació i execució**
 
 Un cop dins del directori del projecte, executa:
 ```bash
@@ -67,7 +67,7 @@ npm run serve
 ```
 Això instal·larà totes les dependències i iniciarà el servidor de desenvolupament.
 
-- Accés a la wiki
+**4. Accés a la wiki**
 
 Obre el navegador i ves a la següent URL:
 ```
