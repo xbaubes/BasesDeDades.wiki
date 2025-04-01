@@ -1,21 +1,21 @@
 - **[Introducció](home)**
 
-- **[Sistemes de Gestió de Bases de Dades](Sistemes-de-Gestió-de-Bases-de-Dades)**
+- **[Sistemes de Gestió de Bases de Dades](SGBD/Sistemes-de-Gestió-de-Bases-de-Dades)**
 
-  - [Relacionals](Bases-de-Dades-Relacionals)
+  - [Relacionals](SGBD/Relacionals/Bases-de-Dades-Relacionals)
 
-    - [Microsoft SQL Server](Microsoft-SQL-Server)
+    - [Microsoft SQL Server](SGBD/Relacionals/Microsoft-SQL-Server/Microsoft-SQL-Server)
 
-  - [NoSQL](Bases-de-Dades-NoSQL)
+  - [NoSQL](SGBD/NoRelacionals/Bases-de-Dades-NoSQL)
 
-- **[Disseny de Bases de Dades](Disseny-de-Bases-de-Dades)**
+- **[Disseny de Bases de Dades](Disseny/Disseny-de-Bases-de-Dades)**
 
-- **[Sentències SQL](Sentències-SQL)**
+- **[Sentències SQL](SentenciesSQL/Sentències-SQL)**
 
-  - [Definició de dades](Sentències-de-definició-de-dades)
+  - [Definició de dades](SentenciesSQL/Sentències-de-definició-de-dades)
 
-  - [Manipulació de dades](Sentències-de-manipulació-de-dades)
+  - [Manipulació de dades](SentenciesSQL/Sentències-de-manipulació-de-dades)
 
-  - [Control de dades](Sentències-de-control-de-dades)
+  - [Control de dades](SentenciesSQL/Sentències-de-control-de-dades)
 
-  - [Control de transaccions](Sentències-de-control-de-transaccions)
+  - [Control de transaccions](SentenciesSQL/Sentències-de-control-de-transaccions)
