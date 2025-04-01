@@ -1,4 +1,4 @@
-![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/Microsoft-SQL-Server.png)
+![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBD/Relacionals/Microsoft-SQL-Server/Microsoft-SQL-Server.png)
 
 Microsoft SQL Server és un sistema de gestió de bases de dades relacionals desenvolupat per Microsoft, dissenyat per emmagatzemar i gestionar dades de manera segura i eficient, utilitzant SQL per a consultes i anàlisi.
 
@@ -14,7 +14,7 @@ Disposa de les següents versions gratuïtes:
 
 Des de l'instal·lador **SQL Server Installation Center** instal·larem un nou SQL Server. Farem una instal·lació "Custom" de la versió Express.
 
-![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/ssic.png)
+![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBD/Relacionals/Microsoft-SQL-Server/ssic.png)
 
 Algunes característiques de les quals us en recomano la configuració:
 - Acceptem les actualitzacions de "Microsoft Update".
@@ -72,12 +72,12 @@ Finalitzada la instal·lació l'obrim i ens identifiquem. Podem identificar-nos 
 
 Cal desactivar la verificació SSL per la connexió a SQL Server, ja que no tenim certificat:
 
-![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/SSLverification.png)
+![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBD/Relacionals/Microsoft-SQL-Server/SSLverification.png)
 
 Així podem crear de forma gràfica una base de dades, i un cop creada podem crear-ne les taules gràficament o podem usar instruccions SQL:
 
-![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/createDB.png)
-![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/useSQLtables.png)
+![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBD/Relacionals/Microsoft-SQL-Server/createDB.png)
+![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBD/Relacionals/Microsoft-SQL-Server/useSQLtables.png)
 
 Després d'un canvi clicka  "Refresh" i veuràs les bases de dades i taules creades.
 També pots revisar-les amb SQL:
@@ -149,18 +149,18 @@ En lloc de fer servir identificadors numèrics autoincrementals, podem utilitzar
 
 Si des del menú de l'esquerre expandim el contingut de la base de dades Geografia podrem accedir a l'eina per la generació de diagrames: "Database Diagrams":
 
-![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/diagram-geografia.png)
+![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBD/Relacionals/Microsoft-SQL-Server/diagram-geografia.png)
 
 Per veure ràpidament el contingut d'una taula podem usar "Select Top 1000 Rows" fent click dret sobre la taula. Aquest ordre genera una consulta SQL per mostrar les primeres 1000 files d'una taula":
 
-![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/viewTable-geografia.png)
-![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/showResults-geografia.png)
+![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBD/Relacionals/Microsoft-SQL-Server/viewTable-geografia.png)
+![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBD/Relacionals/Microsoft-SQL-Server/showResults-geografia.png)
 
 ## SQL Server Configuration Manager
 
 És una eina administrativa proporcionada per Microsoft SQL Server que serveix per gestionar i configurar els components del servidor SQL. Per exemple, ens permet gestionar els serveis SQL Server, iniciant-los, aturant-los, pausant-los o reiniciant-los.
 
-![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBDR/sscm.png)
+![MicrosoftSQLServer](https://github.com/xbaubes/BasesDeDades/wiki/SGBD/Relacionals/Microsoft-SQL-Server/sscm.png)
 
 ## Connexió amb aplicacions
 
