@@ -1,0 +1,11 @@
+{
+    "name": "wiki-basesdedades-docsify",
+    "version": "1.0.0",
+    "description": "Documentació md en local amb Docsify",
+    "scripts": {
+      "serve": "npx docsify-cli serve ."
+    },
+    "devDependencies": {
+      "docsify-cli": "^4.4.4"
+    }
+}
