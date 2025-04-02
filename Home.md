@@ -24,8 +24,8 @@ Una ***base de dades*** és un conjunt organitzat d'informació o dades estructu
 
 Hi ha diversos tipus de bases de dades segons com s'organitza la informació, però es poden classificar en dos grans categories:
 
-- **[Relacionals](Bases-de-Dades-Relacionals)**: Organitzen la informació en taules amb files i columnes, fent servir SQL per gestionar relacions (ex: MySQL, PostgreSQL, [SQL Server](Microsoft-SQL-Server)).
-- **[No relacionals / NoSQL](Bases-de-Dades-NoSQL)**: Guarden la informació en formats flexibles, com documents o claus-valor, i permeten escalar fàcilment (ex: MongoDB, Redis, Cassandra).
+- **[Relacionals](https://github.com/xbaubes/BasesDeDades/wiki/Bases-de-Dades-Relacionals)**: Organitzen la informació en taules amb files i columnes, fent servir SQL per gestionar relacions (ex: MySQL, PostgreSQL, [SQL Server](https://github.com/xbaubes/BasesDeDades/wiki/Microsoft-SQL-Server)).
+- **[No relacionals / NoSQL](https://github.com/xbaubes/BasesDeDades/wiki/Bases-de-Dades-NoSQL)**: Guarden la informació en formats flexibles, com documents o claus-valor, i permeten escalar fàcilment (ex: MongoDB, Redis, Cassandra).
 
 ## 🧱 Estructura i components bàsics
 
@@ -40,8 +40,8 @@ Una base de dades relacional està formada per:
 
 Algunes de les tecnologies que es tractaran en aquesta wiki inclouen:
 
-- **[SGBD](Sistemes-de-Gestió-de-Bases-de-Dades)**: Programari que permet crear, gestionar i interactuar amb bases de dades.
-- **[SQL](Sentències-SQL)**: Llenguatge de consulta estructurat per treballar amb bases de dades relacionals.
+- **[SGBD](https://github.com/xbaubes/BasesDeDades/wiki/Sistemes-de-Gesti%C3%B3-de-Bases-de-Dades)**: Programari que permet crear, gestionar i interactuar amb bases de dades.
+- **[SQL](https://github.com/xbaubes/BasesDeDades/wiki/Sent%C3%A8ncies-SQL)**: Llenguatge de consulta estructurat per treballar amb bases de dades relacionals.
 - **ORM**: Mecanismes com Entity Framework, Hibernate o Sequelize que faciliten la connexió entre aplicacions i bases de dades.
 
 ## 💾 Visualització offline de la wiki
@@ -83,6 +83,6 @@ I ja podràs consultar la wiki des del repositori local.
 
 ## 🔗 Primers passos
 
-- **[Modelatge i Disseny de Bases de Dades](Disseny-de-Bases-de-Dades)**.
+- **[Modelatge i Disseny de Bases de Dades](https://github.com/xbaubes/BasesDeDades/wiki/Disseny-de-Bases-de-Dades)**.
 
 ---
