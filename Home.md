@@ -1,4 +1,4 @@
-# 📚 Introducció a les Bases de Dades
+# <img src="https://raw.githubusercontent.com/wiki/xbaubes/BasesDeDades/.docsify/logo-icon.png" alt="Descripció" height="30"> Introducció a les Bases de Dades
 
 Benvingut a aquesta wiki de ***Bases de Dades***! Aquest espai està dedicat a comprendre els conceptes fonamentals, les tecnologies i les pràctiques habituals relacionades amb el món de les bases de dades.
 
