@@ -62,3 +62,5 @@ CREATE TABLE Composicio (
 "QuickDBD", [quickdatabasediagrams.com](https://www.quickdatabasediagrams.com/)
 
 "w3 Schools", [w3schools.com](https://www.w3schools.com/sql/sql_examples.asp)
+
+---

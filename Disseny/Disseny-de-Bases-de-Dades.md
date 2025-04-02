@@ -125,3 +125,5 @@ Boada, Miquel
 "SQL For Dummies", [dummies.com](https://www.dummies.com/article/technology/programming-web-design/sql/how-to-design-a-sql-database-160840/)
 
 "w3 Schools", [w3schools.com](https://www.w3schools.com/sql/sql_examples.asp)
+
+---

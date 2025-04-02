@@ -192,3 +192,5 @@ Identifica't amb el nou usuari creat i verifica'n els permisos:
 "SQLSERVER TUTORIAL.NET", [sqlservertutorial.net](https://www.sqlservertutorial.net/)
 
 "tutorialspoint", [tutorialspoint.com](https://www.tutorialspoint.com/ms_sql_server/index.htm)
+
+---
