@@ -7,26 +7,12 @@
   <meta name="description" content="Bases de dades">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
   <link rel="stylesheet" href=".docsify/vue.css">
+  <link rel="stylesheet" href=".docsify/custom-footer.css">
 </head>
 <body>
   <div id="app">Carregant...</div>
-  <script>
-    window.$docsify = {
-      name: 'BasesDeDades wiki',
-      repo: 'https://github.com/xbaubes/BasesDeDades/wiki',
-      homepage: 'Home.md',
-      auto2top: true,
-      loadSidebar: '.docsify/_Sidebar-docsify.md',
-      subMaxLevel: 2/*,
-      loadFooter: true,
-      footer: {
-        display: 'bottom',
-        filename: '_Footer.md'
-      }*/
-    }
-  </script>
-  <!-- Docsify v4 -->
+  <footer id="footer"></footer>
+  <script src=".docsify/docsify-config.js"></script>
   <script src=".docsify/docsify@4.js"></script>
-  <!--<script src="//unpkg.com/docsify-footer-enh/dist/docsify-footer-enh.min.js"></script>-->
 </body>
 </html>
